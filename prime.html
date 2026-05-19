@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+          <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+      </div>
+           </a>
+          <!-- purchases -->
+          <div class="purchases">
+          <h3>مشترياتك</h3>
+          </div>
+          <!-- Cart -->
+      <div class="cart">
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+      </div>
+      </div>  
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="cloud"></div>
+    <div class="part1-prime">
+      <div><img src="imgs/prime/a1.png" alt=""></div>
+      <h1>استمتع بأفضل مزايا التسوق والترفيه</h1>
+      <h3>توصيل مجاني، أفلام ومسلسلات، عروض حصرية والمزيد</h3>
+      <p>برايم يكلف فقط ‏29 ج.م.‏/الشهر. يمكنك الإلغاء في أي وقت.</p>
+      <a href="">اكتشف اشتراكات اخري</a>
+      <button>اشترك الان</button>
+    </div>
+    <div class="part2-prime">
+      <div class="part2-pr">
+        <h2>اكتشف أفضل مزايا أمازون مع برايم</h2>
+        <div class="up-prime">
+          <div>
+            <img src="imgs/prime/a2.png" alt="">
+            <h3>توصيل سريع ومجاني</h3>
+            <p>استلم طلباتك في نفس اليوم أو اليوم التالي.</p>
+          </div>
+          <div>
+            <img src="imgs/prime/a3.png" alt="">
+            <h3>برايم فيديو</h3>
+            <p>شاهد أشهر الأفلام والمسلسلات، بالإضافة إلى إنتاجات أمازون الأصلية والحائزة على جوائز عالمية من جهازك المفضل.</p>
+          </div>
+          <div>
+            <img src="imgs/prime/a4.png" alt="">
+            <h3>يوم برايم</h3>
+            <p>إمكانية الاستفادة من أكبر تخفيضات السنة.</p>
+          </div>
+        </div>
+      </div>
+      <div class="part2-pr2">
+        <h2>المزيد من مزايا برايم</h2>
+        <div class="down-prime">
+          <div>
+            <img src="imgs/prime/a5.png" alt="">
+            <h3>توصيل سريع ومجاني</h3>
+            <p>استلم طلباتك في نفس اليوم أو اليوم التالي.</p>
+          </div>
+          <div>
+            <img src="imgs/prime/a6.png" alt="">
+            <h3>يوم برايم</h3>
+            <p>إمكانية الاستفادة من أكبر تخفيضات السنة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="part3-prime">
+      <h2>اختر خطتك</h2>
+      <p>استمتع بأفضل مزايا التسوق والترفيه مقابل ‏29 ج.م.‏ كل 1 شهر. يمكنك الإلغاء في أي وقت.</p>
+      <div class="radio-box">
+        <div class="box-radio">
+          <div class="radio"></div>
+          <h3>اشتراك 1 شهر</h3>
+          <h2>29 ج.م.‏</h2>
+          <p>كل 1 شهر</p>
+        </div>
+        <div class="box-radio">
+          <div class="radio"></div>
+          <h3>اشتراك سنوي</h3>
+          <h2>249 ج.م.‏</h2>
+          <p>كل 1 سنة</p>
+        </div>
+      </div>
+      <button>اشترك فى برايم</button>
+    </div>
+    <section class="faq-section">
+      <h2>الأسئلة الشائعة</h2>
+      <hr>
+      <details>
+        <summary>ما هي المزايا المشمولة ضمن اشتراك أمازون برايم؟</summary>
+        <div class="content">
+          <p>مع برايم، يمكنك الاستمتاع بمزايا الترفيه التي تشمل مشاهدة مجانية لأشهرالأفلام والمسلسلات العالمية، وألعاب فيديو مجانية مع اشتراك شهري بقناة تويتش، إضافةً إلى التوفير مع توصيل مجاني وسريع غير محدود، عروض حصرية على مدار السنة، والمزيد.</p>
+        </div>
+      </details>
+      <details>
+        <summary>ما هي طرق الدفع التي يمكن استخدامها للاشتراك في برايم؟</summary>
+        <div class="content">
+          <p>للاشتراك، يجب أن يكون لديك طريقة دفع صالحة محفوظة في حسابك. تشمل طرق الدفع المقبولة بطاقات فيزا وماستركارد الائتمانية والدفع الفوري المحلية والعالمية. لا تملك بطاقة ائتمانية أو دفع فوري؟ الآن يمكنك استخدام خط الموبايل المفوتر أو مسبق الدفع من Vodafone أو Etisalat للاشتراك في برايم، أو حمل تطبيق My Orange أو Ana Vodafone للاشتراك.</p>
+        </div>
+      </details>
+      <details>
+        <summary>ماذا لو كنتُ مشتركاً في برايم عبر موقع أمازون مختلف؟</summary>
+        <div class="content">
+          <p>إذا كنت تعيش في مصر ولديك اشتراك أمازون برايم على موقع آخر تابع لأمازون، ننصح بتغيير اشتراكك إلى Amazon.eg. تسوق بمجموعة واسعة من العلامات التجارية المصرية مع توصيل برايم السريع والمجاني واستفد من خدمة العملاء في مصر، بالإضافة إلى إمكانية مشاهدة مجموعة واسعة من الأفلام والمسلسلات على برايم فيديو.</p>
+        </div>
+      </details>
+      <details>
+        <summary>متى سيتم خصم رسوم الاشتراك؟</summary>
+        <div class="content">
+          <p>عند انتهاء الفترة الترويجية أو فترة الاشتراك الخاصة بك، سنقوم تلقائياً بخصم الرسوم لفترة الاشتراك التالية.</p>
+        </div>
+      </details>
+    </section>
+
+
+
+
+
+     
+    
+
+  </main>
+  
+
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+
+
+
+
+
+<footer>
+  <div class="footer-signin">
+    <p>مشاهدة التوصيات الخاصة بك</p>
+    <button>تسجيل الدخول</button>
+    <span>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></span>
+  </div>
+  <button class="back-to-top">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

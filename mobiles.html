@@ -1,0 +1,1457 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+  <main class="mobiles">
+    <div class="cloud"></div>
+    <aside>
+      <div class="aside-part3">
+        <h3>القسم</h3>
+      <ul>
+        <li><a href="electronics.html"><i class="fa-solid fa-chevron-left"></i> الكترونيات</a></li>
+        <li><a href="electronics.html"><i class="fa-solid fa-chevron-left"></i> الجوالات والموبيلات واجهزة الاتصال</a></li>
+      </ul>
+      </div>
+      
+      <div class="aside-part2">
+        <h3>الجوالات والموبيلات</h3>
+        <ul class="p1">
+            <li><a href="">الهواتف المحمولة الكبرى</a></li>
+            <li><a href="">الهواتف المحمولة خالية من بطاقة الاتصال وغير المقفلة</a></li>
+        </ul>
+      </div>
+
+      <div class="aside-part3">
+        <h3>مؤهل للحصول على شحن مجاني</h3>
+        <a href=""><SPan><div class="square"></div>الشحن المجاني</SPan><br> يحصل جميع المستخدمين على شحن مجاني للطلبات التي تشحن من قبل أمازون</a>
+      </div>
+      <div class="aside-part3">
+        <h3>يوم التوصيل</h3>
+        <a href=""><SPan><div class="square"></div>احصل عليها غداً</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <div class="elegoa">
+          <a href=""><SPan><div class="square"></div>سامسونج</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاومي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>انفينيكس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ابل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اوبو</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>متورولا</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ريلمي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اونر</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لا شيء</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>نوكيا</SPan></a>
+        </div>
+        
+      </div>
+      <div class="aside-part3">
+        <h3>الحالة</h3>
+        <a href=""><SPan><div class="square"></div>جديد</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مستخدم</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>آراء العميل</h3>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <a href="">وأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>السعر</h3>
+        <a href="">حتى 999 جنيه</a><br>
+        <a href="">من 1000 إلى 1999 جنيه</a><br>
+        <a href="">من 2000 إلى 2999 جنيه</a><br>
+        <a href="">من 3000 إلى 4999 جنيه</a><br>
+        <a href="">من 5000 إلى 7999 جنيه</a><br>
+        <a href="">8000 جنيه فأكثر</a>    
+      </div>
+      <div class="aside-part3">
+        <h3>العروض والتخفيضات</h3>
+        <a href="">جميع الخصومات</a><br>
+        <a href="">صفقات اليوم</a>  
+      </div>
+      <div class="aside-part3">
+        <h3>يدعم نظام الملاحة عبر الأقمار الصناعية</h3>
+        <a href=""><SPan><div class="square"></div>نظام تحديد المواقع العالمي (GPS)</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>جلوناس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>جاليليو</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>بيدو</SPan></a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>الفلاش</h3>
+        <a href=""><SPan><div class="square"></div>مصباح LED مزدوج</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>LED</SPan></a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>المدخل</h3>
+        <a href=""><SPan><div class="square"></div>شاشة تعمل باللمس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>أزرار</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ميكروفون</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>الاتصال الهاتفي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لوحة مفاتيح</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لوحة المفاتيح الرقمية</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لوحة مفاتيح رقمية</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاشة تعمل باللمس مع دعم القلم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>إيماءة</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>حجم ذاكرة الوصول العشوائي</h3>
+        <a href=""><SPan><div class="square"></div>ما يصل إلى 1.9 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 2 إلى 3.9 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 4 إلى 5.9 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>6 إلى 7.9 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 8 إلى 9.9 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>10 جيجابايت فما فوق</SPan></a>      </div>
+      <div class="aside-part3">
+        <h3>دقة الكاميرا الأمامية</h3>
+        <a href=""><SPan><div class="square"></div>حتى 6.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>7.0 إلى 9.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 10.0 إلى 12.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>13.0 ميجابكسل فأكثر</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العناصر المضمنة</h3>
+        <a href=""><SPan><div class="square"></div>كابل USB</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>أبرة دفع حاوية الشريحة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>محول الطاقة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>غطاء هاتف</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>دليل البدء السريع</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>سماعة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>واقي الشاشة</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>معدل تحديث الشاشة بالهرتز</h3>
+        <a href=""><SPan><div class="square"></div>60</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>90</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>120</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>144</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>تشحن من قبل أمازون</h3>
+        <a href=""><SPan><div class="square"></div> يشحن من قبل أمازون</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>عدد فتحات بطاقة SIM</h3>
+        <a href=""><SPan><div class="square"></div>شريحة واحدة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شريحتين</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>أربع شرائح</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>أوضاع الكاميرا</h3>
+        <a href=""><SPan><div class="square"></div>برنامج</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مدى ديناميكي عالي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>انفينيكس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>بانوراما</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>الوضع الليلي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>أولوية فتحة العدسة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>بورتريه</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>تلقائي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>رياضات</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مخصص</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>يدوي</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>دقة العرض</h3>
+        <a href=""><SPan><div class="square"></div>1080 × 2400</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2340 x 1080</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>240 × 320</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1080 x 2340</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720 × 1640</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720 × 1640</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1280 x 720</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>3840 x 2160</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1920 x 1080</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1520 × 720</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720 x 1560</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>719 × 1440</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>320 x 240</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2400 x 1080</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>3119 × 1440</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1600 x 720</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1079 × 1920</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1440 × 2560</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1440 x 3120</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720 x 1600</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720 × 1280</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720 × 1280</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1559 × 720</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>1170 x 2532</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>دقة مستشعر صور الكاميرا الخلفية</h3>
+        <a href=""><SPan><div class="square"></div>حتى 9.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 10 إلى 12.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 13 إلى 15.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>16 ميجابكسل فما فوق</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الوزن</h3>
+        <a href=""><SPan><div class="square"></div>ما يصل إلى 141.9 جم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 142 إلى 197.9 جم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>198 إلى 254.9 جم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>255 جم فما فوق</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اوبو</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>سعة التخزين</h3>
+        <a href=""><SPan><div class="square"></div>ما يصل إلى 3.9 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>4 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>8 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>16 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>32 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>64 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>128 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>256 جيجابايت</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>512 جيجابايت</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>نظام التشغيل</h3>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 14</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>سيمبيان 9.1</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>آي أو إس 4</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 11.0</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 4.0</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 10.0</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 12.0</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 13.0</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 4.1</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 4.3</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>أندرويد 8.0</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>آي أو إس 17</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>فان تاتش OS 4</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>نيوكلاس OS</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>واجهة MIUI 8</span></a>
+        <a href="#" class="os-item"><div class="square"></div><span>EMUI 10.0</span></a>
+      </div>
+      <div class="aside-part3">
+        <h3>نوع العرض</h3>
+        <a href=""><SPan><div class="square"></div>شاشة LCD</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاشة OLED</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>AMOLED</SPan></a>
+        </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <a href=""><SPan><div class="square"></div>سامسونج</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاومي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>انفينيكس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ابل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اوبو</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>متورولا</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ريلمي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اونر</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لا شيء</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>نوكيا</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>نسبة باعية</h3>
+        <a href=""><SPan><div class="square"></div>16:9</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>5:4</SPan></a>
+      </div>
+      <div class="aside-part3">
+  <h3>ميزة الأمان</h3>
+  <a href=""><SPan><div class="square"></div>التعرف على بصمات الأصابع</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>التعرف على الوجه</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>التعرف على الصوت</SPan></a>
+      </div>
+      <div class="aside-part3">
+  <h3>دقة التقاط الفيديو</h3>
+  <a href=""><SPan><div class="square"></div>1080p</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>4K</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>720p</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>8K</SPan></a>
+      </div>
+      <div class="aside-part3">
+  <h3>الاتصال</h3>
+  <a href=""><SPan><div class="square"></div>الأشعة تحت الحمراء</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>بلوتوث</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>واي فاي</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>NFC</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>USB</SPan></a>
+      </div>
+      <div class="aside-part3">
+  <h3>التكنولوجيا الخلوية</h3>
+  <a href=""><SPan><div class="square"></div>2G</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>3G</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>4G</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>5G</SPan></a>
+      </div>
+      <div class="aside-part3">
+  <h3>نوع العدسة</h3>
+  <a href=""><SPan><div class="square"></div>زاوية واسعة</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>زاوية فائقة الاتساع</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>عدسات ذات زاوية واسعة للغاية</SPan></a><br>
+  <a href=""><SPan><div class="square"></div>ماكرو (Macro)</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <a href=""><SPan><div class="square"></div>سامسونج</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاومي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>انفينيكس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ابل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اوبو</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>متورولا</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ريلمي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اونر</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لا شيء</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>نوكيا</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الوزن</h3>
+  
+        <a href=""><SPan><div class="square"></div>ما يصل إلى 141.9 جم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 142 إلى 197.9 جم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>198 إلى 254.9 جم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>255 جم فما فوق</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>قدرة البطارية</h3>
+        <a href=""><SPan><div class="square"></div>ما يصل إلى 2,999 مللي أمبير</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>3,000 إلى 3,999 مللي أمبير</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>4,000 إلى 4,999 مللي أمبير</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>5,000 إلى 5,999 مللي أمبير</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>6,000 مللي أمبير وأكثر</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>التنقل باستخدام نظام GPS</h3>
+        <a href=""><SPan><div class="square"></div>نعم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لا</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الميزات المادية</h3>
+        <a href=""><SPan><div class="square"></div>قابلة لإعادة التدوير</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مقاوم لدرجة الحرارة</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>تكنولوجيا الاتصالات اللاسلكية</h3>
+        <a href=""><SPan><div class="square"></div>شبكة LTE</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>جي إس إم (GSM)</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>واي فاي (Wi-Fi)</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>سي دي ام ايه (CDMA)</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>يو ام تي اس (UMTS)</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>تقنية البلوتوث</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اتصال المدى القريب (NFC)</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>عامل الشكل</h3>
+        <a href=""><SPan><div class="square"></div>شاشة قابلة للطي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>كلاسيكي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لوحي (Tablet)</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>دقة التقاط الفيديو</h3>
+        <a href=""><SPan><div class="square"></div>1080p</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>4K</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>720p</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>8K</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>عمر البطارية</h3>
+        <a href=""><SPan><div class="square"></div>ما يصل إلى 6.9 ساعات</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>7 إلى 12.9 ساعة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>13 إلى 18.9 ساعة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>19 ساعة وما فوق</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <a href=""><SPan><div class="square"></div>سامسونج</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاومي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>انفينيكس</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ابل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اوبو</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>متورولا</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ريلمي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>اونر</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>لا شيء</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>نوكيا</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>سنة الطراز</h3>
+        <a href=""><SPan><div class="square"></div>2024</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2023</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2022</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2021</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2020</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2019</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2018</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2017</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>2015</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>نوع البطارية</h3>
+        <a href=""><SPan><div class="square"></div>ليثيوم أيون</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ليثيوم بوليمر</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>حجم الشاشة</h3>
+        <a href=""><SPan><div class="square"></div>حتى 12.9 سم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 13 إلى 14.9 سم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 15 إلى 17.9 سم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>18 سم فأكثر</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>مقبس سماعات الرأس</h3>
+        <a href=""><SPan><div class="square"></div>3.5 ملم</SPan></a>
+      </div>
+
+      <div class="aside-part3">
+        <h3>الميزات</h3>
+        <a href=""><SPan><div class="square"></div>الشحن اللاسلكي العكسي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>الهاتف الأساسي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>بشريحتين</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>دعم الشحن السريع</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>ذاكرة قابلة للتوسيع</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>راديو FM</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شاشة مفتوحة دائماً</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>شحن لاسلكي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>قابل للطي</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>قدرة نقطة الاتصال المحمولة</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مفتوح من المصنع</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مقاوم للماء</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مكبرات صوت ستيريو</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>يدعم منفذ USB OTG</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>GPS مدمج</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>التوافق مع المنزل الذكي</h3>
+        <a href=""><SPan><div class="square"></div>غير متوافق</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>البائع</h3>
+        <a href=""><SPan><div class="square"></div>Amazon.eg</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>Yalla Tager - يلا تاجر</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>EL-SHABORY</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>Premium-eg</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>المعز.ستور</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>M-Plus22</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>التوفر</h3>
+        <a href=""><SPan><div class="square"></div>في المخزون فقط</SPan></a>
+      </div>
+        <div class="aside-part3">
+        <h3>دقة الكاميرا</h3>
+        <a href=""><SPan><div class="square"></div>حتى 2.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 3 إلى 4.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 5 إلى 7.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 8 إلى 12.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>من 13 إلى 19.9 ميجابكسل</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>20 ميجابكسل وأكثر</SPan></a>
+      </div>
+    </aside>
+
+
+    <div class="main-mobile">
+      <div class="main-mobile1">
+        <h2>موبايلات</h2>
+        <hr>
+        <div>
+            <img src="imgs/mobile/a1.jpg" >
+            <img class="image" src="imgs/mobile/a2.jpg" >
+        </div>
+      </div>
+      <hr>
+      <div class="main-mobilee">
+        <div class="main-mobileee">
+          <h2>تسوق حسب الماركة</h2>
+         <div class="main-mobile2">
+          <img src="imgs/mobile/b1.jpg" alt="">
+          <img src="imgs/mobile/b2.jpg" alt="">
+          <img src="imgs/mobile/b3.jpg" alt="">
+          <img src="imgs/mobile/b4.jpg" alt="">
+          <img src="imgs/mobile/b5.jpg" alt="">
+          <img src="imgs/mobile/b6.jpg" alt="">
+          <img src="imgs/mobile/b7.jpg" alt="">
+          <img src="imgs/mobile/b8.jpg" alt="">
+          <img src="imgs/mobile/b9.jpg" alt="">
+          <img src="imgs/mobile/b10.jpg" alt="">
+          <img src="imgs/mobile/b11.jpg" alt="">
+          <img src="imgs/mobile/b12.jpg" alt="">
+         </div>
+        </div>
+      </div>
+      <div class="mobile-slider ">
+      <div class="mobile-slider-container">
+        <h2 class="mobile-title">تسوق حسب الفئة</h2>
+        <button class=" prev-bt"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class=" next-bt"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mobile-wrapper">
+          <div class="mobile-card"><img src="imgs/mobile/c1.png"  alt=""></div>
+          <div class="mobile-card"><img src="imgs/mobile/c2.png"  alt=""></div>
+          <div class="mobile-card"><img src="imgs/mobile/c3.png"  alt=""></div>
+          <div class="mobile-card"><img src="imgs/mobile/c4.png"  alt=""></div>
+          <div class="mobile-card"><img src="imgs/mobile/c5.png"  alt=""></div>
+          <div class="mobile-card"><img src="imgs/mobile/c6.png"  alt=""></div>          
+        </div>
+      </div>
+      </div>
+      <div class="mobile-slider2">
+          <h2 class="section-title">أحدث الإصدارات</h2>
+          <div class="slider-container">
+          <button class="scroll-btn prev" id="prev-latest"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="scroll-btn next" id="next-latest"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider2-wrapper" id="latest-wrapper">
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/mobile/d1.jpg" alt="">
+              </div>
+              <div class="info">
+                <p class="brand">اوبو</p>
+                <h3 class="p-name">موبايل أوبو A5i بذاكرة رام 4 جيجابايت وذاكرة ROM 64 جيجابايت أرجواني لامع</h3>
+                <div class="rating-mob">
+                  <div class="ratingmob-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <span>91</span>
+                </div>
+                <p class="price-mob">13,520<sup>جنيه</sup></p>
+                <p class="discount">(14% off)</p>
+                <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+                <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+                </div>
+             </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box">
+    <img src="imgs/mobile/d2.jpg" alt="iPhone 15">
+  </div>
+  <div class="info">
+    <p class="brand">أبل</p>
+    <h3 class="p-name">أبل آيفون 15، ذاكرة 128 جيجابايت، لون أسود - يدعم تقنية 5G</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+      </div>
+      <span>1,250</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot black" style="background-color: black;"></span>
+      <span class="dot blue" style="background-color: rgb(105, 105, 242); border: 2px solid black;"></span>
+      <span class="dot pink" style="background-color: pink;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box">
+    <img src="imgs/mobile/d3.jpg" alt="Samsung A54">
+  </div>
+  <div class="info">
+    <p class="brand">سامسونج</p>
+    <h3 class="p-name">سامسونج جالكسي A54 بشريحتين اتصال، 128 جيجا، 8 جيجا رام - أبيض</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <span>840</span>
+    </div>
+    <p class="price-mob">18,400<sup>جنيه</sup></p>
+    <p class="discount">(15% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot white" style="background-color: white;"></span>
+      <span class="dot black" style="background-color: black; border: 2px solid black;"></span>
+      <span class="dot lime" style="background-color: lime;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box">
+    <img src="imgs/mobile/d4.jpg" alt="Realme 11">
+  </div>
+  <div class="info">
+    <p class="brand">ريلمي</p>
+    <h3 class="p-name">ريلمي 11 بشريحتين اتصال، ذاكرة 256 جيجا، 8 جيجا رام - ذهبي</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <span>520</span>
+    </div>
+    <p class="price-mob">11,200<sup>جنيه</sup></p>
+    <p class="discount">(5% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot gold" style="background-color: gold;"></span>
+      <span class="dot black" style="background-color: #c2bdb6; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box">
+    <img src="imgs/mobile/d5.jpg" alt="Redmi Note 13">
+  </div>
+  <div class="info">
+    <p class="brand">شاومي</p>
+    <h3 class="p-name">شاومي ريدمي نوت 13، ذاكرة 256 جيجا، 8 جيجا رام، أزرق ثلجي</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+      </div>
+      <span>310</span>
+    </div>
+    <p class="price-mob">10,500<sup>جنيه</sup></p>
+    <p class="discount">(20% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot blue"></span>
+      <span class="dot gray"></span>
+      <span class="dot black"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d6.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">سامسونج</p>
+    <h3 class="p-name">سامسونج جالكسي A17، ذاكرة 128 جيجا، رام 6 جيجا - فضي</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+      </div>
+      <span>91</span>
+    </div>
+    <p class="price-mob">12,450<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #C0C0C0; border: 2px solid black;"></span>
+      <span class="dot" style="background-color: #333;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d7.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">سامسونج</p>
+    <h3 class="p-name">سامسونج جالكسي A17، ذاكرة 128 جيجا، رام 6 جيجا - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+      </div>
+      <span>85</span>
+    </div>
+    <p class="price-mob">12,450<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #000; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d8.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">سامسونج</p>
+    <h3 class="p-name">سامسونج جالكسي A17، ذاكرة 256 جيجا، رام 8 جيجا - رمادي</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">14,200<sup>جنيه</sup></p>
+    <p class="discount">(12% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #444; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+            <div class="img-box"><img src="imgs/mobile/d9.jpg" alt=""></div>
+            <div class="info">
+    <p class="brand">سامسونج</p>
+    <h3 class="p-name">سامسونج جالكسي A17، ذاكرة 128 جيجا، رام 6 جيجا - لبني</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+      </div>
+      <span>77</span>
+    </div>
+    <p class="price-mob">12,450<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #87CEEB; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d10.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">شاومي</p>
+    <h3 class="p-name">ريدمي 15C ذاكرة 128 جيجا، رام 4 جيجا - أزرق متموج</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>215</span>
+    </div>
+    <p class="price-mob">8,900<sup>جنيه</sup></p>
+    <p class="discount">(15% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #1E90FF; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d11.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">موتورولا</p>
+    <h3 class="p-name">موتورولا Edge 40، ذاكرة 256 جيجا، رام 8 جيجا - أسود مط</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+      </div>
+      <span>45</span>
+    </div>
+    <p class="price-mob">18,500<sup>جنيه</sup></p>
+    <p class="discount">(5% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #1a1a1a; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d12.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">موتورولا</p>
+    <h3 class="p-name">موتورولا Edge 40، ذاكرة 256 جيجا، رام 8 جيجا - أزرق كحلي</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>62</span>
+    </div>
+    <p class="price-mob">18,500<sup>جنيه</sup></p>
+    <p class="discount">(5% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #000080; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d13.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">موتورولا</p>
+    <h3 class="p-name">موتورولا موتو G54، ذاكرة 128 جيجا، رام 8 جيجا - أخضر زيتوني</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+      </div>
+      <span>38</span>
+    </div>
+    <p class="price-mob">11,200<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #556B2F; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d14.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">أبل</p>
+    <h3 class="p-name">أبل آيفون 13، ذاكرة 128 جيجا، لون أخضر داكن - أصلي</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+      </div>
+      <span>512</span>
+    </div>
+    <p class="price-mob">31,500<sup>جنيه</sup></p>
+    <p class="discount">(8% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #00443d; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+            <div class="slider2-card">
+  <div class="img-box"><img src="imgs/mobile/d15.jpg" alt=""></div>
+  <div class="info">
+    <p class="brand">موتورولا</p>
+    <h3 class="p-name">موتورولا موتو G84، ذاكرة 256 جيجا، رام 12 جيجا - لبني فاتح</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>190</span>
+    </div>
+    <p class="price-mob">15,800<sup>جنيه</sup></p>
+    <p class="discount">(14% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+    <div class="colors">
+      <span class="dot" style="background-color: #ADD8E6; border: 2px solid black;"></span>
+    </div>
+  </div>
+            </div>
+          </div>
+          </div>
+          <img class="image-mobile" src="imgs/mobile/e1.jpg" alt="">
+      </div>
+      <hr>
+      <div class="container1-mob">
+          <h2>تسوق حسب الذاكرة</h2>
+          <div>
+            <img src="imgs/mobile/f1.png" alt="">
+            <img src="imgs/mobile/f2.png" alt="">
+            <img src="imgs/mobile/f3.png" alt="">
+            <img src="imgs/mobile/f4.png" alt="">
+          </div>
+      </div>
+      <hr>
+      <div class="container2-mob">
+          <h2>تسوق حسب السعر</h2>
+          <div>
+            <img src="imgs/mobile/f5.png" alt="">
+            <img src="imgs/mobile/f6.png" alt="">
+            <img src="imgs/mobile/f7.png" alt="">
+            <img src="imgs/mobile/f8.png" alt="">
+            <img src="imgs/mobile/f9.png" alt="">
+            <img src="imgs/mobile/f10.png" alt="">
+          </div>
+      </div>
+      <hr>
+      <div class="apple-mob">
+            <img src="imgs/mobile/g1.jpg" alt="">
+            <div class="cards-apple">
+              <div class="slider3-card">
+              <div class="img-box">
+                <img src="imgs/mobile/g3.jpg" alt="">
+              </div>
+              <div class="info">
+                <p class="brand">آبل</p>
+                <h3 class="p-name">آبل آيفون 15 برو ماكس، ذاكرة 256 جيجابايت، تيتانيوم طبيعي، شاشة Super Retina XDR مقاس 6.7 بوصة</h3>
+                <div class="rating-mob">
+                  <div class="ratingmob-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <span>1,250</span>
+                </div>
+                <p class="price-mob">45,999<sup>جنيه</sup></p>
+                <p class="discount">(10% off)</p>
+                <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+                <div class="colors">
+                  <span class="dot blue" style="background-color: #4b4be8;"></span>
+                  <span class="dot black" style="background-color:black; border: 2px solid black;"></span>
+                  <span class="dot gray" style="background-color:gray;"></span>
+                </div>
+             </div>
+              </div>
+              <div class="slider3-card">
+              <div class="img-box">
+                <img src="imgs/mobile/g2.jpg" style="padding: 3px 0;" alt="">
+              </div>
+              <div class="info">
+                <p class="brand">آبل</p>
+                <h3 class="p-name">آبل آيباد برو موديل 2024، شاشة Ultra Retina XDR مقاس 11 بوصة، ذاكرة 256 جيجابايت، واي فاي، لون أسود فلكي</h3>
+                <div class="rating-mob">
+                  <div class="ratingmob-stars">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-regular fa-star"></i>
+                  </div>
+                  <span>91</span>
+                </div>
+                <p class="price-mob">55,000<sup>جنيه</sup></p>
+                <p class="discount">(14% off)</p>
+                <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+                <div class="colors">
+                  <span class="dot blue" style="background-color: #4b4be8;border: 2px solid black;"></span>
+                  <span class="dot black" style="background-color: black;"></span>
+                  <span class="dot gray" style="background-color: gray;"></span>
+                </div>
+             </div>
+              </div>
+            </div>
+      </div>
+      <div class="title-mob">
+            <a href=""><p> 12-12 من 313 نتائج ل<span> الجوالات والموبايلات</span></p></a>
+      </div>
+      <div class="card-mob">
+          <div class="card">
+            <div class="img-card">
+              <img class="big" src="imgs/mobile/h1.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot black" style="background-color: black;"></span>
+                  <span class="dot orange" style="background-color: orange; border: 2px solid black;"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>3.9</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>103,099 <sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img class="small" src="imgs/mobile/h2.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: grey; border: 2px solid black;"></span>
+                  <span class="dot black" style="background-color: black;"></span>
+                  <span class="dot gray" style="background-color: blue;"></span>
+              </div>
+              <h3 class="p-name">موبايل انفنيكس هوت 60 شبكة الجيل الخامس 5G+/شاشة IPS 6.7 بوصة HD+ 120Hz/رام 6+6GB/تخزين 128GB/ميديا تيك ديمنستي 7060/كاميرا 50MP/بطارية 5 200mAh/بطارية 18 واط/مع شاحن، أسود أنيق</h3>
+              <div class="rating">
+                  <span>3.8</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>7,989<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/mobile/h3.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: blue;"></span>
+                  <span class="dot black" style="background-color: black; border: 2px solid black;"></span>
+                  <span class="dot gray" style="background-color: gray;"></span>
+              </div>
+              <h3 class="p-name">موبايل شاومي ريدمي 15C بمعالج ميديا تك هيليو G81 الترا وذاكرة 8GB وذاكرة تخزين 256GB وشاشة 6.9 بوصة بمعدل تحديث 120Hz ومزود بكاميرا مزدوجة 50MP مع شاحن، أسود غامق (بلاك ميد نايت)</h3>
+              <div class="rating">
+                  <span>4.3</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>8,487<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/mobile/h4.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: blue;"></span>
+                  <span class="dot black" style="background-color: black;"></span>
+                  <span class="dot gray" style="background-color: #C0C0C0; border: 2px solid black;"></span>
+              </div>
+              <h3 class="p-name">شاومي Redmi A3 موبايل بتصميم فخم يشبه الكاميرات الاحترافية وشاشة عملاقة 6.71 بوصة بتردد 90Hz لتجربة تصفح سلسة.يأتي ببطارية ضخمة 5000 مللي أمبير تدوم طويلاً مع منفذ شحن Type-C ومعالج اقتصادي يعتمد عليه في المهام اليومية.</h3>
+              <div class="rating">
+                  <span>4.1</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>12,487<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img class="small" src="imgs/mobile/h5.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: blue; border: 2px solid black;"></span>
+                  <span class="dot black" style="background-color: black;"></span>
+                  <span class="dot gray" style="background-color: #C0C0C0;"></span>
+              </div>
+              <h3 class="p-name">انفنيكس هوت 60 | تخزين 128GB + 6+6GB RAM | ازرق شادو | شاشة 6.6 انش HD+ | بطارية 5160mAh | شاحن سريع 18 واط نوع C متضمن | ثنائي شرائح الاتصال | اندرويد 13</h3>
+              <div class="rating">
+                  <span>4.9</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>6,999<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/mobile/h6.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: blue;"></span>
+                  <span class="dot black" style="background-color: black; border: 2px solid black;"></span>
+                  <span class="dot gray" style="background-color: #C0C0C0;"></span>
+              </div>
+              <h3 class="p-name">هاتف POCO C85، ذاكرة وصول عشوائي 8 جيجابايت، سعة تخزين 256 جيجابايت، كاميرا 50 ميجابكسل، شاشة غامرة 6.9 بوصة، بطارية 6000 مللي أمبير تدعم الشحن السريع بقوة 33</h3>
+              <div class="rating">
+                  <span>4.8</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>13,570<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img class="small" src="imgs/mobile/h7.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: rgb(201, 97, 18); border: 2px solid black;"></span>
+                  <span class="dot black" style="background-color: rgb(47, 175, 239); "></span>
+                  <span class="dot gray" style="background-color: #C0C0C0;"></span>
+              </div>
+              <h3 class="p-name">موبايل انفينيكس هوت 60 شبكة الجيل الخامس 5G شاشة 6.7 بوصة عالية الدقة HD 120 هرتز ومعيار مقاومة للمياه ورام 6+6 جيجا وذاكرة 128 جيجا وميدياتيك ديمنستي 7060</h3>
+              <div class="rating">
+                  <span>4.5</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>10,570<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/mobile/h8.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: blue;"></span>
+                  <span class="dot black" style="background-color: black; border: 2px solid black;"></span>
+                  <span class="dot gray" style="background-color: #C0C0C0;"></span>
+              </div>
+              <h3 class="p-name">هاتف ذكي سامسونج جالاكسي A17 LTE أندرويد 128 جيجابايت وذاكرة رام 6 جيجابايت أسود مع 6 ترقيات لنظام التشغيل شاشة كبيرة كاميرا بدقة 50 ميجابكسل مع مثبت بصري</h3>
+              <div class="rating">
+                  <span>4.3</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>9,570<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img class="small" src="imgs/mobile/h9.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue" style="background-color: rgb(97, 97, 97); border: 2px solid black;"></span>
+                  <span class="dot black" style="background-color: black; "></span>
+                  <span class="dot gray" style="background-color: #a5a4a4;"></span>
+              </div>
+              <h3 class="p-name">موبايل نوكيا 105 بشريحتين اتصال، 4 ميجابايت، شبكة الجيل الثاني 2G - لون اسود</h3>
+              <div class="rating">
+                  <span>4.7</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price"><sup>00</sup>570<sup>جنيه</sup></p>
+              <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+              <p class="date">توصيل مجاني <span>غداً، 1 مايو</span></p>
+            </div>
+          </div>
+          <div class="card">
+  <div class="img-card">
+    <img src="imgs/mobile/h10.jpg" alt="Redmi Note 15 Pro">
+  </div>
+  <div class="info-card">
+    <div class="colors">
+        <span class="dot" style="background-color: #2b2b2b; border: 2px solid black;"></span>
+        <span class="dot" style="background-color: #5d5d5d;"></span>
+    </div>
+    <h3 class="p-name">شاومي ريدمي نوت 15 برو، ذاكرة 256 جيجابايت، 12 جيجا رام، كاميرا احترافية 200 ميجابكسل، شحن فائق السرعة 120 واط - لون أسود</h3>
+    <div class="rating">
+        <span>4.8</span>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+    </div>
+    <p class="price"><sup>00</sup>18,500<sup>جنيه</sup></p>
+    <p class="offer">خصم إضافي 10% مع بطاقات CIB</p>
+    <p class="date">توصيل مجاني <span>غداً، 12 مايو</span></p>
+  </div>
+          </div>
+          <div class="card">
+  <div class="img-card">
+    <img src="imgs/mobile/h11.jpg" alt="Infinix GT 20 Pro">
+  </div>
+  <div class="info-card">
+    <div class="colors">
+        <span class="dot" style="background-color: #b5a68d; border: 2px solid black;"></span>
+        <span class="dot" style="background-color: #1a1a1a;"></span>
+    </div>
+    <h3 class="p-name">انفينيكس GT 20 برو مخصص للألعاب، ذاكرة 256 جيجابايت، 12 جيجا رام، معالج Dimensity 8200 Ultimate، شاشة 144 هرتز - ذهبي سايبر</h3>
+    <div class="rating">
+        <span>4.6</span>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+    </div>
+    <p class="price"><sup>00</sup>16,200<sup>جنيه</sup></p>
+    <p class="offer">تقسيط يصل إلى 18 شهر بدون فوائد</p>
+    <p class="date">توصيل مجاني <span>الأربعاء، 13 مايو</span></p>
+  </div>
+          </div>
+          <div class="card">
+  <div class="img-card">
+    <img src="imgs/mobile/h12.jpg" alt="S24 Ultra">
+  </div>
+  <div class="info-card">
+    <div class="colors">
+        <span class="dot" style="background-color: #6a6378; border: 2px solid black;"></span>
+        <span class="dot" style="background-color: #2b2b2b;"></span>
+        <span class="dot" style="background-color: #d1d1d1;"></span>
+    </div>
+    <h3 class="p-name">سامسونج جالكسي S24 الترا، ذاكرة 512 جيجابايت، 12 جيجا رام، قلم S-Pen مدمج، يدعم تقنيات الذكاء الاصطناعي Galaxy AI - تيتانيوم بنفسجي</h3>
+    <div class="rating">
+        <span>4.9</span>
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+    </div>
+    <p class="price"><sup>00</sup>52,800<sup>جنيه</sup></p>
+    <p class="offer">وفر 2000 جنيه عند الدفع بالبطاقات البنكية</p>
+    <p class="date">توصيل مجاني <span>غداً، 12 مايو</span></p>
+  </div>
+          </div>
+      </div>
+      <div class="res-card">
+          <a href="">عرض كل النتائج</a>
+      </div>
+
+    </div>
+
+
+     
+    
+
+  </main>
+
+
+
+<footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

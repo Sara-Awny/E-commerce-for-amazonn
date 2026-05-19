@@ -1,0 +1,2648 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+
+
+
+
+  <main class="mobiles">
+<div class="cloud"></div>
+
+    <aside>
+      <div class="aside-part3">
+        <h3>القسم</h3>
+      </div>
+      <div class="aside-part2">
+        <h3>ألعاب الفيديو</h3>
+        <ul class="p1">
+            <li><a href="">أنظمة الألعاب المحمولة</a></li>
+<li><a href="">خدمات التثبيت</a></li>
+<li><a href="">الأنظمة القديمة</a></li>
+<li><a href="">ألعاب لينكس</a></li>
+<li><a href="">ماك</a></li>
+<li><a href="">نينتندو سويتش</a></li>
+<li><a href="">نينتندو سويتش 2</a></li>
+<li><a href="">الكمبيوتر</a></li>
+<li><a href="">بلاي ستيشن 4</a></li>
+<li><a href="">بلاي ستيشن 5</a></li>
+<li><a href="">إكس بوكس 360</a></li>
+<li><a href="">إكس بوكس ون</a></li>
+<li><a href="">إكس بوكس سيريس إكس</a></li>
+        </ul>
+      </div>
+      <div class="aside-part3">
+        <h3>مؤهل للحصول على شحن مجاني</h3>
+        <a href=""><SPan><div class="square"></div>الشحن المجاني</SPan><br> يحصل جميع المستخدمين على شحن مجاني للطلبات التي تشحن من قبل أمازون</a>
+      </div>
+      <div class="aside-part3">
+        <h3>يوم التوصيل</h3>
+        <a href=""><SPan><div class="square"></div>احصل عليها اليوم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>احصل عليها غداً</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <a href=""><span><div class="square"></div>ريدراجون</span></a><br>
+<a href=""><span><div class="square"></div>Playstation</span></a><br>
+<a href=""><span><div class="square"></div>ريزر</span></a><br>
+<a href=""><span><div class="square"></div>لوجيتك جي</span></a><br>
+<a href=""><span><div class="square"></div>هايبر اكس</span></a><br>
+<a href=""><span><div class="square"></div>جيم سير</span></a><br>
+<a href=""><span><div class="square"></div>بي اكس ان</span></a><br>
+<a href=""><span><div class="square"></div>ليكفي</span></a><br>
+<a href=""><span><div class="square"></div>Banhey</span></a><br>
+<a href=""><span><div class="square"></div>اليكترونيك ارتس</span></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الحالة</h3>
+        <a href=""><SPan><div class="square"></div>جديد</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مستخدم</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>آراء العميل</h3>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <a href="">وأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>السعر</h3>
+        <a href="">حتى 25 جنيه</a><br>
+<a href="">25 إلى 50 جنيه</a><br>
+<a href="">50 إلى 100 جنيه</a><br>
+<a href="">100 إلى 200 جنيه</a><br>
+<a href="">200 إلى 300 جنيه</a><br>
+<a href="">300 إلى 400 جنيه</a><br>
+<a href="">400 جنيه فأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>العروض والتخفيضات</h3>
+        <a href="">مهرجان عروض أمازون</a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>تشحن من قبل أمازون</h3>
+        <a href=""><SPan><div class="square"></div> يشحن من قبل أمازون</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>التوفر</h3>
+        <a href=""><SPan><div class="square"></div>في المخزون فقط</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>البائع</h3>
+        <a href=""><span><div class="square"></div>Amazon.eg</span></a><br>
+<a href=""><span><div class="square"></div>TheGameCaveEgypt</span></a><br>
+<a href=""><span><div class="square"></div>Shopping--Online</span></a><br>
+<a href=""><span><div class="square"></div>Games_World_Egypt</span></a><br>
+<a href=""><span><div class="square"></div>Games2 Egypt</span></a><br>
+<a href=""><span><div class="square"></div>Hardware Market Egypt</span></a><br>
+<a href=""><span><div class="square"></div>Add-Ons Store</span></a>
+      </div>
+    </aside>
+
+
+    <div class="main-mobile">
+      <div class="main-mobile1">
+        <h2>ألعاب الفيديو</h2>
+        <h3 class="video-up">تسوق حسب الفئة</h3>
+        <div class="mobile-wrapper video-wrapper">
+          <div class="mobile-card video-card"><img src="imgs/video/a1.jpg"  alt=""><h3>بلاي ستيشن</h3></div>
+          <div class="mobile-card video-card"><img src="imgs/video/a2.jpg"  alt=""><h3>نينتيندو</h3></div>
+          <div class="mobile-card video-card"><img src="imgs/video/a3.jpg"  alt=""><h3>وحدات تحكم الالعاب</h3></div>
+          <div class="mobile-card video-card"><img src="imgs/video/a4.jpg"  alt=""><h3>بطاقات رقمية</h3></div>
+        </div>
+      </div>
+      <hr>
+      <div class="main-mobile1">
+        <h3 class="video-up up">أفضل الماركات</h3>
+        <div class="mobile-wrapper vid-wrapper">
+          <img src="imgs/video/b1.jpg"  alt="">
+          <img src="imgs/video/b2.jpg"  alt="">
+          <img src="imgs/video/b3.jpg"  alt="">
+          <img src="imgs/video/b4.jpg"  alt="">
+        </div>
+      </div>
+      <hr>
+      <div class="mobile-slider2">
+       <h2 class="section-title">أفضل العروض</h2>
+       <div class="slider-container container-video">
+          <button class="scroll-btn prev" id="prev-latest"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="scroll-btn next" id="next-latest"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider2-wrapper " id="latest-wrapper">
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c1.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c2.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c3.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c4.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c5.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c6.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c7.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c8.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c9.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c10.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c11.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c12.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c13.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c14.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c15.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c16.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c17.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c18.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c19.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c20.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c21.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c22.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c23.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c24.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c25.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c26.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img class="image-vid" src="imgs/video/d1.jpg" alt="">
+          <img class="image-vid" src="imgs/video/d2.jpg" alt="">
+        </div>
+      </div>
+      <hr>
+      <div class="mobile-slider2">
+       <h2 class="section-title">أجهزة الألعاب والواقع الافتراضي</h2>
+       <div class="slider-container container-video">
+          <button class="scroll-btn prev" id="prev-latest"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="scroll-btn next" id="next-latest"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider2-wrapper latest-wrapper" id="latest-wrapper">
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c1.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c2.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c3.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c4.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c5.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c6.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c7.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c8.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c9.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c10.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c11.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c12.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c13.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c14.jpg" alt="">
+              </div>
+              <div class="info">
+                <p class="brand">أسوس</p>
+                <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+                <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+                </div>
+                <p class="price-mob">45,999<sup>جنيه</sup></p>
+                <p class="discount">(10% off)</p>
+                <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c15.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c16.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c17.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c18.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c19.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c20.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c21.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c22.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c23.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c24.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c25.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c26.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+          </div>
+        </div>
+         <div><img class="image-vid" src="imgs/video/e8.jpg" alt="">
+        </div>
+      </div>
+      <div class="mobile-slider2">
+       <h2 class="section-title">إكسسوارات</h2>
+       <div class="slider-container container-video">
+          <button class="scroll-btn prev" id="prev-latest"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="scroll-btn next" id="next-latest"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider2-wrapper latest-wrapper" id="latest-wrapper">
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c1.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c2.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c3.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c4.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c5.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c6.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c7.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c8.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c9.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c10.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c11.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c12.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c13.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c14.jpg" alt="">
+              </div>
+              <div class="info">
+                <p class="brand">أسوس</p>
+                <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+                <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+                </div>
+                <p class="price-mob">45,999<sup>جنيه</sup></p>
+                <p class="discount">(10% off)</p>
+                <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c15.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c16.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c17.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c18.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c19.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c20.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c21.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c22.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c23.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c24.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c25.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c26.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-slider2">
+       <h2 class="section-title">بطاقات رقمية</h2>
+       <div class="slider-container container-video">
+          <button class="scroll-btn prev video-btn-prev" id="prev-latest"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="scroll-btn next video-btn-next" id="next-latest"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="slider2-wrapper latest-wrapper" id="latest-wrapper">
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c1.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c2.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c3.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c4.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c5.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c6.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c7.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c8.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c9.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c10.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c11.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c12.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c13.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c14.jpg" alt="">
+              </div>
+              <div class="info">
+                <p class="brand">أسوس</p>
+                <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+                <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+                </div>
+                <p class="price-mob">45,999<sup>جنيه</sup></p>
+                <p class="discount">(10% off)</p>
+                <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+              </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c15.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c16.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c17.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c18.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c19.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c20.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c21.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c22.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c23.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c24.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c25.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+            <div class="slider2-card">
+              <div class="img-box">
+                <img src="imgs/video/c26.jpg" alt="">
+              </div>
+              <div class="info">
+    <p class="brand">أسوس</p>
+    <h3 class="p-name">لابتوب جيمنج ASUS TUF Dash F15 بشاشة 144 هرتز ومعالج Core i7 - أسود</h3>
+    <div class="rating-mob">
+      <div class="ratingmob-stars">
+        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+      </div>
+      <span>120</span>
+    </div>
+    <p class="price-mob">45,999<sup>جنيه</sup></p>
+    <p class="discount">(10% off)</p>
+    <a href="#" class="offer">10% off NBE Visa Signature Credit Cards</a>
+  </div>
+            </div>
+          </div>
+       </div>
+       <hr style="color: #dddddda3;">
+        <div class="img-elec">
+            <img src="imgs/electronics/c1.png" >
+            <img class="image" src="imgs/electronics/c2.jpg" >
+        </div>
+      </div>
+        <div class="title-mob">
+            <a href=""><p> 12-12 من 20,000 نتائج ل<span> ألعاب الفيديو</span></p></a>
+        </div>
+        <div class="card-mob">
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i1.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i2.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i3.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i4.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i5.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i6.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i7.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i8.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i9.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i10.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i11.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="img-card">
+              <img src="imgs/video/i12.jpg" alt="">
+            </div>
+            <div class="info-card">
+              <div class="colors">
+                  <span class="dot blue"></span>
+                  <span class="dot black"></span>
+                  <span class="dot gray"></span>
+              </div>
+              <h3 class="p-name">ابل آيفون 17 Pro Max (256 جيجابايت) - برتقالي كوني مع خاصية Face ID | مدفوع الضريبة | ضمان رسمي لمدة سنتين</h3>
+              <div class="rating">
+                  <span>91</span>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-regular fa-star"></i>
+              </div>
+              <p class="price">13,520<sup>25</sup> <sup>جنيه</sup></p>
+              <p class="offer">خصم 50% مع بطاقات myCIB</p>
+            </div>
+          </div>
+        </div>
+        <div class="res-card">
+          <a href="">عرض كل النتائج</a>
+        </div>
+
+      </div>
+
+    </div>
+     
+    
+
+  </main>
+
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+  
+<footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

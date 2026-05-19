@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+
+
+
+  <main class="mobiles">
+<div class="cloud"></div>
+
+    <aside>
+      <div class="aside-part3">
+        <h3>القسم</h3>
+      <div class="aside-part3">
+        <h3>بطاقات الهدايا</h3>
+        <a href=""><SPan>بطاقات الهدايا</SPan></a><br>
+      </div>
+      </div>
+      <div class="aside-part3">
+        <h3>البائع</h3>
+        <a href=""><SPan><div class="square"></div>Amazon.eg</SPan></a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>آراء العميل</h3>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <a href="">وأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>السعر</h3>
+        <a href="">400 جنيه فأكثر</a>  
+      </div>
+      <div class="aside-part3">
+        <h3>تشحن من قبل أمازون</h3>
+        <a href=""><SPan><div class="square"></div> يشحن من قبل أمازون</SPan></a>
+      </div>
+      
+      <div class="aside-part3">
+        <h3>التوفر</h3>
+        <a href=""><SPan><div class="square"></div>في المخزون فقط</SPan></a>
+      </div>
+        
+    </aside>
+
+
+    <div class="main-mobile">
+      <div class="cards-part1">
+        <h2>متجر بطاقات الهدايا | هدية لكل مناسبة</h2>
+        <p>امنح أحباءك الحرية في اختيار هداياهم مع بطاقات الهدايا الإلكترونية من أمازون. فهي مثالية لأعياد الميلاد، والتهاني وأكثر من ذلك!</p>
+        <div class="card-img1">
+            <img src="imgs/cards/a1.png" >
+            <img class="image" src="imgs/cards/a2.jpg" >
+        </div>
+        <div class="btn-cards">
+          <div class="btn1-cards">الرصيد في بطاقة الهدية</div>
+          <div class="btn2-cards">استرداد بطاقة الهدية</div>
+          <div class="btn3-cards">تسويق بطاقات هدية الكترونية</div>
+        </div>
+      </div>
+      <section class="gift-cards-section">
+        <div class="section-header">
+            <h2>الأعلى تصنيفاً</h2>
+            <a href="#">الأكثر إقبالاً</a>
+        </div>
+        <div class="cards-container">
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/b1.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/b2.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/b3.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/b4.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/b5.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/b6.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+        </div>
+     </section>
+     <section class="gift-cards-section">
+        <div class="section-header">
+            <h2>موصى به لك</h2>
+        </div>
+        <div class="cards-container">
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/c1.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/c2.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/c3.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/c4.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/c5.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/c6.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+        </div>
+     </section>
+        <div class="card-gi1">
+            <h2>ميزات المنتج الجديدة</h2>
+            <div class="fit">
+                <img src="imgs/cards/d.jpg" alt="Amazon Gift Card">
+            </div>
+        </div>
+        <section class="gift-cards-section">
+        <div class="section-header">
+            <h2>400 جنيه فأكثر</h2>
+        </div>
+        <div class="cards-container">
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/e1.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/e2.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/e3.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/e4.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+        </div>
+     </section>
+     <section class="gift-cards-section">
+        <div class="section-header">
+            <h2>الأكثر مبيعًا</h2>
+            <a href="#">شاهد المزيد</a>
+        </div>
+        <div class="cards-container">
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/f1.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/f2.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/f3.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/f4.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/f5.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+            <div class="product-cardgi">
+            <div class="image-box">
+                <img src="imgs/cards/f6.jpg" alt="Amazon Gift Card">
+                <button class="quick-view">نظرة سريعة</button>
+            </div>
+            <div class="card-info">
+                <div class="price">
+                    <span class="currency">جنيه</span>
+                    <span class="amount">500</span>
+                    <span class="zeros">00</span>
+                </div>
+                <p class="description">بطاقة هدايا إلكترونية من أمازون - قطعة كيك</p>
+                <div class="rating">
+                    <span class="count">48</span>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+            </div>
+        </div>
+     </section>
+        <div class="title-mob">
+            <a href=""><p> 12-12 من  38 نتائج ل <span>بطاقات الهدايا</span></p></a>
+        </div>
+        <div class="cardgi-container">
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g1.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g2.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g3.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="productgi-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g4.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g5.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g6.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g7.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g8.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g9.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g10.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g11.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+  <div class="product-cardgi">
+    <div class="img-wrappergi">
+      <img src="imgs/cards/g12.jpg" alt="بطاقة هدايا">
+    </div>
+    <div class="product-infogi">
+      <h3 class="product-title">بطاقة هدايا إلكترونية - توصيل فوري عبر البريد الإلكتروني من أمازون</h3>
+      <div class="rating-row">
+        <span class="rating-avg">4.4</span>
+        <div class="stars">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <span class="rating-count">(261)</span>
+      </div>
+      <div class="price-box">
+        <span class="currency">جنيه</span>
+        <span class="main-price">500</span>
+        <span class="decimal">00</span>
+      </div>
+      <p class="availability">متوفر</p>
+    </div>
+  </div>
+</div>
+        <div class="res-card">
+          <a href="">عرض كل النتائج</a>
+        </div>
+
+    </div>
+
+
+     
+    
+
+  </main>
+  
+
+
+
+
+
+
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+  
+<!-- FOOter -->
+  <footer>
+  <div class="footer-signin">
+    <p>مشاهدة التوصيات الخاصة بك</p>
+    <a href="signin.html">
+        <button>تسجيل الدخول</button>
+    </a>
+    <span>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></span>
+  </div>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

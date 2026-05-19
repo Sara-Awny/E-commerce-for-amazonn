@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+  <!-- home -->
+  <main class="main">
+    <div class="cloud"></div>
+    <div class="slider">
+        <div class="slides">
+          <img src="imgs/img1.jpg" class="slide active">
+          <img src="imgs/img2.jpg" class="slide">
+          <img src="imgs/img3.jpg" class="slide">
+          <img src="imgs/img4.jpg" class="slide">
+          <img src="imgs/img5.jpg" class="slide">
+          <img src="imgs/img6.jpg" class="slide">
+        </div>
+        <div class="btns">
+          <button class="prev"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="next"></i><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+        <div class="fog-overlay"></div>
+    </div>
+    <div class="box-container">
+        <div class="box-card">
+            <h3>اشتراك برايم علينا</h3>
+            <div class="single-img"><img src="imgs/card.jpg"></div>
+            <a href="prime.html">استفد بالعرض</a>
+        </div>
+        <div class="box-card">
+            <h3>ماركات عالمية توصلك لحد البيت</h3>
+            <div class="single-img"><img src="imgs/marka.jpg"></div>
+            <a href="fashion.html">عرض المزيد</a>
+        </div>
+        <div class="box-card offer-card">
+            <h3>ركن العروض و التوفير</h3>
+            <div class="box-grid">
+                <div class="item large-item">
+                    <img src="imgs/o1.jpg" alt="العرض الرئيسي">
+                    <p>اشتري دلوقتي</p>
+                </div>
+                <div class="item small-item">
+                    <img src="imgs/o2.jpg" alt="خصم 50">
+                    <p>الموضة</p>
+                </div>
+                <div class="item small-item">
+                    <img src="imgs/o3.jpg" alt="خصم 10">
+                    <p>سوبرماركت</p>
+                </div>
+                <div class="item small-item">
+                    <img src="imgs/o4.jpg" alt="خصم 25">
+                    <p>الكترونيات</p>
+                </div>
+            </div>
+            <a href="today's-offers.html" class="see-more">اكتشف عروض أكثر</a>
+        </div>
+        <div class="box-card">
+            <h3>أسبوع الجمال | خصم حتى 10%</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/b1.jpg"><p>العناية بالبشرة</p></div>
+                <div class="item"><img src="imgs/b2.jpg"><p>المكياج</p></div>
+                <div class="item"><img src="imgs/b3.jpg"><p>العناية بالشعر</p></div>
+                <div class="item"><img src="imgs/b4.jpg"><p>العطور</p></div>
+            </div>
+            <a href="#">اشتري الآن</a>
+        </div>
+       <div class="box-card">
+            <h3>موضة تبدأ من 199 جنيه</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/f1.jpg"><p>موضة للنساء</p></div>
+                <div class="item"><img src="imgs/f2.jpg"><p>موضة للرجال</p></div>
+                <div class="item"><img src="imgs/f3.jpg"><p>أحذية للنساء</p></div>
+                <div class="item"><img src="imgs/f4.jpg"><p>أحذية للرجال</p></div>
+            </div>
+            <a href="today's-offers.html">اشتري الآن</a>
+        </div>
+        <div class="box-card">
+            <h3>اشتري 5 واحصل على خصم 5%</h3>
+            <div class="single-img"><img src="imgs/buy5.jpg"></div>
+            <a href="today's-offers.html">تسوق المزيد</a>
+        </div>
+        <div class="box-card">
+            <h3>خصم حتى 40% | عروض آخر فرصة</h3>
+            <div class="single-img"><img src="imgs/last.jpg"></div>
+            <a href="bazaar.html">اشتري الآن</a>
+        </div>
+        <div class="box-card">
+            <h3>خصم حتى 20% - عالم الكمبيوتر</h3>
+            <div class="single-img"><img src="imgs/pc.jpg"></div>
+            <a href="electronics.html">اكتشف أكثر</a>
+        </div>
+    </div>
+    <!-- one step -->
+    <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">تسوق أدوات الرياضة  <a href="#">اكتشف أكثر</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/l1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l13.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l14.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l15.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l16.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l17.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l18.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l19.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l20.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/l21.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+    <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">ركن التوفير | توصيل مجاني* <a href="#">أبدأ تسوق</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/m1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m13.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m14.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m15.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m16.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m17.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m18.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m19.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m20.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/m21.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+    <div class="box-containerr">
+        <div class="box-card">
+            <h3>موضة بأسعار ما تتصدقش</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/one1.jpg"><p>هودي للسيدات</p></div>
+                <div class="item"><img src="imgs/one2.jpg"><p>هودي للرجال</p></div>
+                <div class="item"><img src="imgs/one3.jpg"><p>أحذية للسيدات</p></div>
+                <div class="item"><img src="imgs/one4.jpg"><p>أحذية للرجال</p></div>
+            </div>
+            <a href="#">اشترى دلوقتي</a>
+        </div>
+        <div class="box-card">
+            <h3>إكسسوارات بأسعار مش طبيعية!</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/one5.jpg"><p>ساعات للسيدات</p></div>
+                <div class="item"><img src="imgs/one6.jpg"><p>ساعات للرجال</p></div>
+                <div class="item"><img src="imgs/one7.jpg"><p>إكسسوارات للنساء</p></div>
+                <div class="item"><img src="imgs/one8.jpg"><p>إكسسوارات للرجال</p></div>
+            </div>
+            <a href="#">اشترى دلوقتي</a>
+        </div>
+        <div class="box-card">
+            <h3>أساسيات البيت من 19 جنيه</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/one9.jpg"><p>الديكور</p></div>
+                <div class="item"><img src="imgs/one10.jpg"><p>التنظيف</p></div>
+                <div class="item"><img src="imgs/one11.jpg"><p>تنظيم وتخزين</p></div>
+                <div class="item"><img src="imgs/one12.jpg"><p>المفارش</p></div>
+            </div>
+            <a href="#">اشتري</a>
+        </div>
+       <div class="box-card">
+            <h3>اللي بتحتاجه كل يوم!</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/one13.jpg"><p>شرابات للنساء</p></div>
+                <div class="item"><img src="imgs/one14.jpg"><p>شرابات للرجال</p></div>
+                <div class="item"><img src="imgs/one15.jpg"><p>أساسيات للنساء</p></div>
+                <div class="item"><img src="imgs/one16.jpg"><p>أساسيات للرجال</p></div>
+            </div>
+            <a href="#">اشتري دلوقتي</a>
+        </div>
+    </div>
+    <!-- two step -->
+    <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">أفضل مختارات المطبخ والمنزل <a href="#">اكتشف أكثر</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/a1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/a13.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+    <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">ماكينات الحلاقة و تصفيف الشعر و المزيد <a href="#">اشترى الان</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/s1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s13.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s14.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s15.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s16.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s17.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/s18.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+    <div class="box-containerr">
+        <div class="box-card">
+            <h3>جدد بيتك | من 25 جنيه</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/two1.jpg"><p>أدوات يدوية</p></div>
+                <div class="item"><img src="imgs/two2.jpg"><p>حنفيات و شاور</p></div>
+                <div class="item"><img src="imgs/two3.jpg"><p>أدوات الحديقة</p></div>
+                <div class="item"><img src="imgs/two4.jpg"><p>أدوات كهربائية</p></div>
+            </div>
+            <a href="#">اشتري الآن</a>
+        </div>
+        <div class="box-card">
+            <h3>دلوقتي أمازون هتوصل وهتركب</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/two5.jpg"><p>غسالات الملابس</p></div>
+                <div class="item"><img src="imgs/two6.jpg"><p>الثلاجات</p></div>
+                <div class="item"><img src="imgs/two7.jpg"><p>غسالات أطباق</p></div>
+                <div class="item"><img src="imgs/two8.jpg"><p>البوتاجازات</p></div>
+            </div>
+            <a href="#">تسوق جميع الأجهزة في العروض</a>
+        </div>
+       <div class="box-card">
+            <h3>توصيل الأثاث وتركيبه بسهولة</h3>
+            <div class="single-img"><img src="imgs/two9.jpg"></div>
+            <a href="#">شاهد كل الأثاث المؤهل</a>
+        </div>
+        <div class="box-card">
+            <h3>المراتب | تبدأ من 935 جنيه</h3>
+            <div class="single-img"><img src="imgs/two10.jpg"></div>
+            <a href="#">تسوق المزيد</a>
+        </div>
+    </div>
+    <!-- three step -->
+     <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">الأجهزة الكهربائية الكبيرة <a href="#">تسوق المزيد</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/h1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h13.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h14.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h15.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h16.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h17.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h18.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/h19.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+    <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">استمتع بمميزات التسوق على أمازون <a href="#">اشتري دلوقتي</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/e1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e13.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e14.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e15.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e16.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e17.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e18.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e19.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e20.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/e21.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+    <div class="box-containerr">
+      <div class="box-card">
+            <h3>بطاقة هدايا لكل مناسبة</h3>
+            <div class="single-img"><img src="imgs/three1.png"></div>
+            <a href="#">اشترى على طول</a>
+        </div>
+        <div class="box-card">
+            <h3>دلوقتي أمازون هتوصل وهتركب</h3>
+            <div class="single-img"><img src="imgs/three2.jpg"></div>
+            <a href="#">شاهد جميع أجهزة التلفزيون المؤهلة</a>
+        </div>
+        <div class="box-card">
+            <h3>أمازون هتركبلك الأجهزة الرياضية</h3>
+            <div class="single-img"><img src="imgs/three3.jpg"></div>
+            <a href="#">تسوّق معدات التمرين المؤهلة</a>
+        </div>
+       <div class="box-card">
+            <h3>عروض موضة ما تفوتكش</h3>
+            <div class="box-grid">
+                <div class="item"><img src="imgs/three4.jpg"><p>قمصان نسائية</p></div>
+                <div class="item"><img src="imgs/three5.jpg"><p>قمصان رجالية</p></div>
+                <div class="item"><img src="imgs/three6.jpg"><p>بنطلون للنساء</p></div>
+                <div class="item"><img src="imgs/three7.jpg"><p>بنطلون للرجال</p></div>
+            </div>
+            <a href="#">اشترى دلوقتي</a>
+        </div>
+    </div>
+      <!-- four step -->
+    <div class="product-slider">
+      <div class="product-slider-container">
+        <h2 class="slider-title">كل الي محتاج تعرفه على أمازون <a href="#">اعرف أكتر</a></h2>
+        <button class="slider-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="slider-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="product-wrapper">
+          <div class="product-card"><img src="imgs/n1.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n2.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n3.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n4.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n5.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n6.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n7.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n8.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n9.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n10.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n11.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n12.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n13.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n14.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n15.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n16.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n17.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n18.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n19.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n20.jpg" alt=""></div>
+          <div class="product-card"><img src="imgs/n21.jpg" alt=""></div>
+        </div>
+     </div>
+    </div>
+  </main>
+
+
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+  
+<!-- FOOter -->
+  <footer>
+  <div class="footer-signin">
+    <p>مشاهدة التوصيات الخاصة بك</p>
+    <a href="signin.html">
+        <button>تسجيل الدخول</button>
+    </a>
+    <span>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></span>
+  </div>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

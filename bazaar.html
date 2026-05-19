@@ -1,0 +1,3174 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+  <nav class="third-header">
+  <div class="container-bazaar">
+    <!-- الجزء الأيمن: اللوجو والروابط -->
+    <div class="right-sidebazaar">
+      <div class="bazaar-logo">
+        <img src="imgs/bazaar/a1.png" alt="Bazaar">
+      </div>
+      <ul class="navbazaar-links">
+        <li><a href="#products-container-bazaar">أسعار مجنونة 🔥</a></li>
+        <li><a href="#products-container-bazaar">النساء</a></li>
+        <li><a href="#products-container-bazaar">الرجال</a></li>
+        <li><a href="#products-container-bazaar">سلع منزلية</a></li>
+        <li><a href="#products-container-bazaar">الإلكترونيات</a></li>
+        <li><a href="#products-container-bazaar">مستحضرات تجميل</a></li>
+        <li><a href="#products-container-bazaar">المطبخ</a></li>
+        <li><a href="#products-container-bazaar">معدات تطوير المنزل</a></li>
+        <li><a href="#products-container-bazaar">الملحقات</a></li>
+      </ul>
+    </div>
+    <div class="left-sidebazaar">
+      <div class="promo-banner">
+        <span>أضف 2 منتجًا إضافيًا للحصول على شحن مجاني</span>
+        <span class="free-shipping-tag">شحن مجاني</span>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="cloud"></div>
+<main class="bazaar">
+    
+  <div class="slider-bazaar">
+        <div class="slides-bazaar">
+          <img src="imgs/bazaar/b1.jpg" class="slide active">
+          <img src="imgs/bazaar/b2.jpg" class="slide">
+          <img src="imgs/bazaar/b3.jpg" class="slide">
+        </div>
+        <div class="btns">
+          <button class="prev"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="next"></i><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+  </div>
+  <div class="ticker-container">
+    <div class="ticker-wrapper">
+      <span class="ticker-item">
+      | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2  | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2 | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2  | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2 | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2  | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2 | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2  | 📦 شحن خلال يومين | 💵 الدفع عند الاستلام متاح | 💸 وفر 10% لما تشتري 6 | 😱 وفر 5% لما تشتري 4 | 🤩 شحن مجاني لما تشتري 2
+      </span>
+    </div>
+</div>
+<div class="categories-wrapper">
+  <button class="scroll-btn right" id="prevBtnbazaar"><i class="fa-solid fa-chevron-right"></i></button>
+  <button class="scroll-btn left" id="nextBtnbazaar"><i class="fa-solid fa-chevron-left"></i></button>
+<section class="categories-section" id="categories-section">
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c1.jpg" alt="تحت 200">
+    </div>
+    <p>تحت 200</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c2.jpg" alt="إلكترونيات">
+    </div>
+    <p>إلكترونيات</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c3.jpg" alt="أساسيات البيت">
+    </div>
+    <p>أساسيات البيت</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c4.jpg" alt="أساسيات البيت">
+    </div>
+    <p>العنايةالشخصية</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c5.jpg" alt="أساسيات البيت">
+    </div>
+    <p>ألعناية المنزلية</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c6.jpg" alt="أساسيات البيت">
+    </div>
+    <p>أدوات الجمال</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c7.jpg" alt="أساسيات البيت">
+    </div>
+    <p>أدوات المطبخ</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c8.jpg" alt="أساسيات البيت">
+    </div>
+    <p>أدوات لاسلكية</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c9.jpg" alt="أساسيات البيت">
+    </div>
+    <p>موضة</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c10.jpg" alt="أساسيات البيت">
+    </div>
+    <p>جزم</p>
+  </div>
+  <div class="category-card">
+    <div class="imagebaz-box">
+      <img src="imgs/bazaar/c11.jpg" alt="أساسيات البيت">
+    </div>
+    <p>الألعاب</p>
+  </div>
+</section>
+</div>
+<img src="imgs/bazaar/EG_BAZAAR_APR_STRIPE_DESK_AR.gif" alt="">
+<section class="products-container-bazaar" id="products-container-bazaar">
+    <ul class="tabs-list">
+        <li data-filter="all">استكشاف</li>
+        <li data-filter="women">النساء</li>
+        <li data-filter="man">الرجال</li>
+        <li data-filter="sport">منتجات الرياضة والأنشطة الخارجية</li>
+        <li data-filter="elec">الإلكترونيات</li>
+    </ul>
+    <div class="products-grid-bazaar" id="categories-section">
+
+<div class="product-card-bazaar"
+     data-brand="ميرا" data-weight="1.2 كجم" data-scent="بدون رائحة" data-age="أطفال" data-skin="جميع أنواع البشرة" data-benefit="راحة وأمان"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e1.jpg" alt="product">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سجادة للاطفال من ميرا، المقاس: 100 × 150 سم، نايلون، متعدد الألوان</p>
+            <p class="stock-label">👀 لم يتبقى سوى 4</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">594<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="sport"
+     data-brand="أمازون بيسك" data-weight="150 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="دعم قوي للمفاصل"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e2.jpg" alt="دعامة كاحل">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">قطعتان من دعامة الكاحل المرنة جيدة التهوية لدعم ضغط الركبة والكوع</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">90<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="500 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="تنظيف عميق"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e3.jpg" alt="مناشف مايكروفايبر">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">طقم مناشف مايكروفايبر احترافية للتنظيف - 20 قطعة قابلة لإعادة الاستخدام</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">900<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="450 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مقاوم للماء وسهل الغسيل"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e4.jpg" alt="بطانة سيليكون">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">بكرة أدراج سيليكون، بطانة سيليكون منقوشة مقاومة للماء وقابلة للغسيل</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">485<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec"
+     data-brand="جيني" data-weight="100 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="تحكم دقيق وسريع"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e5.jpg" alt="ماوس ضوئي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">ماوس إنترنت ضوئي M-S088 M بمنفذ USB بتصميم عصري وسلك طويل</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">206<sup>78</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="اليو" data-weight="300 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مريح وخفيف الوزن"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e6.jpg" alt="شبشب سيلاش">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">اليو شبشب سيلاش ابيض ساطع - مريح وعصري</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">600<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women"
+     data-brand="سامسونج" data-weight="80 جرام" data-scent="رائحة جلد طبيعي" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مظهر كلاسيكي فاخر"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e7.jpg" alt="سوار ساعة سامسونج">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">أوستيك جلد طبيعي لساعة سامسونج جالاكسي 46 ملم - أحمر للجنسين</p>
+            <p class="stock-label">👀 لم يتبقى سوى 4</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">199<sup>99</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="جينيريك" data-weight="350 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مقاوم للحرارة وسهل التنظيف"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e8.jpg" alt="طفاية زجاج">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جوهر زجاجي (حنقمك) من جينيريك - طفاية سجائر زجاجية فاخرة</p>
+            <p class="stock-label">👀 عرض خاص</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">107<sup>91</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women"
+     data-brand="كوتون" data-weight="200 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="قطن ناعم ومريح"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e9.jpg" alt="تي شيرت نسائي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كوتون تي شيرت للنساء بأكمام قصيرة - خامة عالية الجودة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 1</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">499<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="جيني" data-weight="150 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="إزالة بقايا الماء بمسحة واحدة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e10.jpg" alt="ممسحة زجاج">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جيني ممسحة زجاجية تزيل بقايا الماء - مثالية للمرايا والأسطح</p>
+            <p class="stock-label">👀 لم يتبقى سوى 4</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">199<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women"
+     data-brand="ويلو" data-weight="220 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="قطن 100% طبيعي مريح"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e11.jpg" alt="تي شيرت">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ويلو تي شيرت للجنسين من يو كم قصير - قطن 100%</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">376<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women"
+     data-brand="بيبو" data-weight="400 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تدفئة ومظهر عصري"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e12.jpg" alt="سويت شيرت">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">بيبو سويت شيرت مطبوع نسائي - تصميم عصري مريح</p>
+            <p class="stock-label">👀 لم يتبقى سوى 1</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">670<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="كوتون" data-weight="60 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="حماية ونعومة للقدمين"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e13.jpg" alt="جوارب كوتون">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كوتون جوارب للرجال اس سي ايه - ناعمة ومريحة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 1</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">191<sup>71</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="250 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="بشرة الأطفال الحساسة" data-benefit="نعومة تامة وحماية"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e14.jpg" alt="سالوبيت أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سالوبيت بكياسين بأكمام قصيرة للأطفال - طقم 3 قطع ألوان متنوعة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">255<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="جونيور" data-weight="300 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="جميع أنواع البشرة" data-benefit="قماش متين ومريح للحركة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e15.jpg" alt="بنطلون جبردين">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">بنطلون جبردين للأولاد من جونيور - لون بني عملي ومريح</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">405<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="تريكوه" data-weight="700 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تصميم مريح للمشي الطويل"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e16.jpg" alt="سنيكرز جلد">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">حذاء سنيكرز جلد تريكوه رجالي - تصميم رياضي كلاسيكي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">400<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="فابير كاستل" data-weight="30 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مسح دقيق خالي من الغبار"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e17.jpg" alt="استيكة فابير كاستل">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">ممحاة (استيكة) فابير كاستل - جودة عالية خالية من الغبار</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">25<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="أمازون بيسك" data-weight="280 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مقاوم للانزلاق ومريح للمياه"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e18.jpg" alt="شبشب رياضي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">شبشب بحر وسونا رياضي للأولاد - خفيف الوزن ومريح</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">150<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="تشوبا تشوبس" data-weight="15 جرام" data-scent="نكهة فواكه مركزة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="انتعاش يدوم طويلاً"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e19.jpg" alt="لبان تشوبا تشوبس">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">لبان تشوبا تشوبس بابل جوم - نكهة فواكه منعشة وممتعة</p>
+            <p class="stock-label">👀 عرض خاص</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">45<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="أمازون بيسك" data-weight="150 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="بشرة أطفال ناعمة" data-benefit="قماش قطني بارد ومريح"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e20.jpg" alt="تي شيرت قطن">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">تي شيرت قطني صيفي مطبوع للأطفال - خامة ناعمة ومريحة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 5</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">180<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="سيڤا" data-weight="500 مللي" data-scent="فراولة وتوت منعش" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="تنظيف عميق وترطيب لليدين"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e21.jpg" alt="صابون سائل">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">صابون سائل لليدين سيڤا برائحة الفراولة والتوت المنعشة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">65<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="800 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="لمسة ديكور كلاسيكية فاخرة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e22.jpg" alt="لوحة فنية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">لوحة كانفس جدارية مطبوعة لمناظر طبيعية كلاسيكية لغرف المعيشة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">210<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="جيني" data-weight="400 جرام" data-scent="زهور عطرة هادئة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="إضاءة ليلية مهدئة ومريحة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e23.jpg" alt="مصباح زهور">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">مصباح إضاءة ليلي ديكور بتصميم زهور داخل قبة زجاجية</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">320<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="50 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مقاوم للصدأ وتصفية ممتازة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e24.jpg" alt="مصفاة شاي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">مصفاة شاي من الاستانلس ستيل المتين بمقبض طويل للاستخدام اليومي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">40<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="أمازون بيسك" data-weight="450 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تدفئة صوف ممتازة للشتاء"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e25.jpg" alt="بلوفر رجالي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">بلوفر رجالي شتوي صوف ناعم بتصميم عصري وألوان متداخلة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">550<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="1.5 كجم" data-scent="يدعم جميع الروائح العطرية" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="توزيع مثالي ومستقر للبخور"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e26.jpg" alt="مبخرة سيراميك">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم مبخرة سيراميك فاخر للديكور المنزلي - 3 قطع بأحجام مختلفة</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">480<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women"
+     data-brand="غارنييه" data-weight="112 مللي" data-scent="زيت زيتون مغذي" data-age="بالغين" data-skin="جميع أنواع البشرة وفروة الرأس" data-benefit="تغطية كاملة للشيب وتغذية عميقة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e27.jpg" alt="صبغة غارنييه">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">صبغة شعر غارنييه كولور ناتشرلز - تغطية كاملة للشيب مع زيت الزيتون</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">110<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec"
+     data-brand="جيني" data-weight="40 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="صوت نقي عالي الدقة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e28.jpg" alt="سماعات أذن">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">سماعات أذن سلكية داخلية مع ميكروفون - صوت نقي وقوي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">95<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="900 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مقاومة للانفجار وتمارين مرنة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e29.jpg" alt="كرة يوغا">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كرة تمارين الجيم واليوغا مضادة للانفجار مع مضخة هواء</p>
+            <p class="stock-label">👀 لم يتبقى سوى 4</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">275<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="200 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مقاوم للحرارة وسهل الفرد للعجين"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e30.jpg" alt="مفرش سيليكون">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">مفرش سيليكون كبير للعجين والخبز مزود بقياسات - مقاوم للحرارة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">145<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec"
+     data-brand="أمازون بيسك" data-weight="50 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="حماية فائقة الشفافية ضد الصدمات"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e31.jpg" alt="جراب آيفون">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">جراب حماية شفاف لآيفون 15 برو ماكس - مقاوم للصدمات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">230<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women"
+     data-brand="أمازون بيسك" data-weight="180 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="قطن ناعم ومريح للاستخدام اليومي"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e32.jpg" alt="جوارب قطن">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">طقم جوارب قطن طويلة ناعمة - ألوان متنوعة (6 أزواج)</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">165<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women"
+     data-brand="صالون بيرفكت" data-weight="10 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="آمن على منطقة العين الحساسة" data-benefit="مظهر رموش طبيعي وكثيف"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e33.jpg" alt="رموش صناعية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">رموش صناعية احترافية من صالون بيرفكت - مظهر طبيعي وكثيف</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">85<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="120 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="تنظيف سريع ومقبض مريح"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e34.jpg" alt="مساحة زجاج">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">مساحة زجاج يدوية صغيرة لتنظيف الأسطح والمرايا - مقبض مريح</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">45<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="30 مللي" data-scent="فانيليا مركزة هادئة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="تعطير منزلي يدوم طويلاً"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e35.jpg" alt="زيت عطري">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">زيت فانيليا عطري مركز للفواحات والتعطير المنزلي - رائحة هادئة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 10</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">55<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec"
+     data-brand="أمازون بيسك" data-weight="350 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="تحسين وضعية الكتابة والعمل وعزل الحرارة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e36.jpg" alt="حامل لابتوب">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">حامل كمبيوتر محمول بلاستيك قوي - وضعية مريحة للكتابة والعمل</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">135<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man sport"
+     data-brand="أمازون بيسك" data-weight="70 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="امتصاص العرق ودعم مريح للتمارين"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e37.jpg" alt="جوارب رياضية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">جوارب رياضية بيضاء طويلة - مريحة للتمارين وكرة القدم</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">75<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="sport man women"
+     data-brand="أمازون بيسك" data-weight="25 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="سيليكون طبي ناعم ضد الحساسية" data-benefit="مقاومة للتعرق والماء والامتداد"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e38.jpg" alt="سوار ساعة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">سوار ساعة سمارت سيليكون بلون زيتي - مرن ومقاوم للماء</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">65<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="sport"
+     data-brand="أمازون بيسك" data-weight="300 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="حفظ الحرارة مع شاشة LED ذكية"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e39.jpg" alt="زجاجة ذكية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">زجاجة مياه حرارية ذكية مع شاشة عرض درجة الحرارة LED</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">195<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="أمازون بيسك" data-weight="380 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="خامة ميلتون ثقيلة ومريحة للرياضة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e40.jpg" alt="بنطلون ميلتون">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">بنطلون ميلتون رجالي رياضي بجوانب مطاطية - لون بني مريح</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">320<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec"
+     data-brand="شاومي" data-weight="190 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="أداء فائق وكاميرا احترافية"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e41.jpg" alt="هاتف شاومي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">هاتف شاومي ريدمي 13 - ذاكرة كبيرة وكاميرا احترافية</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">8900<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec"
+     data-brand="أمازون بيسك" data-weight="15 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="حماية قصوى للشاشة ضد الخدش والكسر"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e42.jpg" alt="سكرينة شاشة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">واقي شاشة زجاجي (سكرينة) للهواتف الذكية - حماية ضد الخدش</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">75<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar"
+     data-brand="أمازون بيسك" data-weight="450 جرام" data-scent="بدون رائحة" data-age="الكل" data-skin="جميع أنواع البشرة" data-benefit="مقاومة الصدأ وتدفق مياه مثالي"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e43.jpg" alt="حنفية مياه">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">صنبور مياه خارجي من النيكل والكروم - جودة عالية ومقاومة للصدأ</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">185<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man"
+     data-brand="أمازون بيسك" data-weight="240 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="ملمس صوف ناعم وتدفئة منزلية تامة"
+     style="cursor: pointer;">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e44.jpg" alt="شبشب صوف">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">شبشب منزلي شتوي مبطن بالصوف - ملمس ناعم ودافئ</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">145<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+                <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="product-card-bazaar" data-category="elec" data-brand="شاومي" data-weight="45 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="حماية متينة ضد الصدمات والخدوش اليومية">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e45.jpg" alt="جراب هاتف">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية أسود بتصميم خيوط العنكبوت وقلب وردي لهواتف شاومي</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">120<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="سبيدو" data-weight="60 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مقاومة تامة للماء لمنع بلل الشعر أثناء السباحة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e46.jpg" alt="بونيه سباحة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">غطاء رأس للسباحة (بونيه) سيليكون ناعم مريح ومقاوم للماء</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">85<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="بافلو" data-weight="40 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مرونة فائقة وسهولة في التركيب والخلع">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e47.jpg" alt="جراب رسومات">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية مرن برسومات كرتونية ملونة لهواتف أندرويد</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">95<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="تويز آر أص" data-weight="350 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="جميع أنواع البشرة" data-benefit="تنمية المهارات العقلية والتركيز من خلال اللعب">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e48.jpg" alt="بازل أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title" style="height: 37px;">لعبة بازل تاتش تعليمية للأطفال بتصميم ديناصور - تنمية مهارات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">180<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="براندو" data-weight="100 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مظهر أنيق وعصري بخامة شيفون خفيفة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e49.jpg" alt="طرحة نسائية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">وشاح (طرحة) شيفون نسائي بنقوش ورود ناعمة وألوان هادئة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">145<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="آبل" data-weight="35 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="شفافية فائقة تبرز لون وتصميم الهاتف الأصلي">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e50.jpg" alt="جراب شفاف">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية شفاف فائق النحافة لهواتف آيفون - يحافظ على مظهر الهاتف</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">70<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="شاومي" data-weight="55 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تتبع التمارين والصحة مع مقاومة تامة للماء">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e51.jpg" alt="ساعة يد">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ساعة يد رياضية ذكية مقاومة للصدمات والماء - لون كحلي</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">450<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="الرواد" data-weight="500 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="نمو سريع وعشب طبيعي كثيف لتزيين الحدائق">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e52.jpg" alt="بذور نجيل">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">بذور نجيل الجازون - عشب طبيعي للمنازل والحدائق سريعة النمو</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">90<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="إيبانيميا" data-weight="200 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مرونة وراحة فائقة أثناء المشي على الشاطئ">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e53.jpg" alt="فليب فلوب">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">شبشب فليب فلوب مريح للبحر والمنزل - لون كحلي مع وردي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">115<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="أمازون بيسك" data-weight="600 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="إضافة لمسة ديكور سيراميك أنيقة وعصرية للمنزل">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e54.jpg" alt="فازة بيضاء">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">فازة ورد سيراميك بيضاء بتصميم هندسي بارز لديكور المنزل</p>
+            <p class="stock-label">👀 لم يتبقى سوى 4</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">210<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="أمازون بيسك" data-weight="150 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="دقة عالية في معايير الطبخ وإعداد الحلويات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e55.jpg" alt="أكواب معيار">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم أكواب ومعايير مطبخ بلاستيك ملون - 6 قطع بأحجام مختلفة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">65<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="فون كيس" data-weight="50 جرام" data-scent="بدون رائحة" data-age="أطفال وبالغين" data-skin="جميع أنواع البشرة" data-benefit="تخفيف التوتر مع حماية كاملة للهاتف">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e56.jpg" alt="جراب بوب إت">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية بتصميم فقاعات بوب إت ملون وممتع لهواتف آيفون</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">130<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="تاون تيم" data-weight="750 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="خامة ممتازة ومظهر كاجوال مريح جداً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e57.jpg" alt="ملابس رجالي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم كاجوال رجالي (سويت شيرت وبنطلون جبردين) - خامة ممتازة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">850<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="شاومي" data-weight="42 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="إطار مرتفع لحماية عدسات الكاميرا من الخدش">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e58.jpg" alt="جراب حماية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية أسود مطفي مع إطار حماية للكاميرا لهواتف شاومي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">110<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="قطونيل" data-weight="300 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="جميع أنواع البشرة" data-benefit="قطن 100% ناعم ولطيف على بشرة الأطفال">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e59.jpg" alt="ملابس أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم أطفال صيفي قطن (تي شيرت وبنطلون ليكرا) - مريح جداً</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">320<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="لاسينزا" data-weight="380 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="ستان ناعم يمنح الراحة والجاذبية أثناء النوم">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e60.jpg" alt="بيجامة حريمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">بيجامة حريمي ستان ناعمة (قطعتين) بلون فوشيا جذاب</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">450<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="الهلال والنجمة" data-weight="400 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="ميلامين مقاوم للكسر ومنظم لتقديم التسالي">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e61.jpg" alt="طبق مقسم">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طبق تسالي مقسم 3 أجزاء من الميلامين عالي الجودة - ألوان جذابة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">125<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="فريدال" data-weight="250 جرام" data-scent="الزهور المنعشة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="انتعاش يدوم طويلاً برائحة زهرية فواحة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e62.jpg" alt="سبراي معطر">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سبراي معطر للجسم (Body Splash) برائحة الزهور المنعشة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">160<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="تانك" data-weight="300 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="حفظ مثالي لدرجة حرارة وسخونة الطعام">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e63.jpg" alt="حقيبة حرارية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">حقيبة غداء (Lunch Bag) حرارية لحفظ برودة وسخونة الطعام</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">195<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="سامسونج" data-weight="50 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مراقبة دقيقة للعلامات الحيوية والأنشطة الرياضية">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e64.jpg" alt="ساعة ذكية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ساعة ذكية بشاشة لمس لمتابعة الصحة والتمارين الرياضية</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">580<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="تورنيدو" data-weight="1.2 كيلو" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="غليان سريع وآمن للمياه مع مظهر زجاجي رائع">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e65.jpg" alt="غلاية مياه">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">غلاية مياه زجاجية (كاتل) سعة 1.7 لتر مع إضاءة LED زرقاء</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">650<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="روكو" data-weight="280 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تنظيم مثالي للأقلام والأدوات للحفاظ على نظافة المكتب">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e66.jpg" alt="منظم مكتب">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">منظم مكتب أبيض مقسم للأقلام والأدوات المكتبية - تصميم أنيق</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">140<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women" data-brand="إيفا" data-weight="100 جرام" data-scent="ترطيب طبيعي" data-age="بالغين" data-skin="البشرة الجافة والمتشققة" data-benefit="ترطيب فائق وعلاج فوري لتشققات القدمين">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e67.jpg" alt="كريم قدم">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كريم مرطب ومغذي للقدمين - لعلاج التشققات والنعومة الفائقة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">95<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="هواوي" data-weight="80 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مظهر فاخر ومقاومة عالية للصدأ والتآكل">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e68.jpg" alt="سوار معدني">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سوار ساعة سمارت من الاستانلس ستيل باللون الكحلي الفاخر</p>
+            <p class="stock-label">👀 لم يتبقى سوى 5</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">280<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="بريفو" data-weight="320 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="راحة تامة للقدمين أثناء المشي لفترات طويلة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e69.jpg" alt="صندل حريمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">صندل حريمي مريح (فلات) بلون بيج مع توكة ذهبية أنيقة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">295<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="أمازون بيسك" data-weight="240 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="جميع أنواع البشرة" data-benefit="ملمس صوف ناعم وتدفئة منزلية تامة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e70.jpg" alt="ملابس أطفال شتوية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سلوبيت أطفال شتوي مبطن بالفرو الناعم لتدفئة مثالية</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">420<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women" data-brand="عبد الصمد القرشي" data-weight="50 جرام" data-scent="المسك الأصيل" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="ثبات عالي ورائحة شرقية فاخرة تدوم أياماً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e71.jpg" alt="زيت عطري">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">زيت مسك مركز طويل الثبات - رائحة عربية أصيلة وفاخرة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">180<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="نانو" data-weight="25 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="حماية الشاشة من الشرخ والكسر عند السقوط">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e72.jpg" alt="واقي شاشة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">واقي شاشة زجاجي (سكرينة) للحماية من الصدمات والخدوش</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">60<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="آبل" data-weight="38 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مقاومة ممتازة لطبعات الأصابع والبقع الزيتية">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e73.jpg" alt="جراب هاتف">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية أبيض بتصميم عصري وخامة مقاومة للبصمات</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">110<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="ديفاكتو" data-weight="210 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تدفئة ممتازة ونعومة فائقة للقدمين داخل المنزل">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e74.jpg" alt="سليبر منزلي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سليبر منزلي حريمي صوف ناعم بتصميم فيونكة أنيقة - لون زيتي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">155<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="اماندا" data-weight="30 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تحديد احترافي وثبات ممتاز للحواجب يدوم طويلاً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e75.jpg" alt="قلم حواجب">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">قلم تحديد حواجب احترافي - لون بني طبيعي ثابت يدوم طويلاً</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">145<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="إل سي وايكيكي" data-weight="180 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="جميع أنواع البشرة" data-benefit="خامة قطنية مريحة جداً ومقاومة لتعرق الصيف">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e76.jpg" alt="فستان أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">فستان أطفال صيفي بنقوش مبهجة - قطن 100% مريح للبشرة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">280<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="امبراطور" data-weight="290 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="قطن مرن يمنح استرخاء تاماً أثناء النوم">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e77.jpg" alt="بنطلون بيجامة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">بنطلون بيجامة رجالي قطن مريح جداً للنوم والاسترخاء بالمنزل</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">220<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="براندو" data-weight="95 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="ثبات ممتاز على الرأس ولا ينزلق بسهولة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e78.jpg" alt="طرحة شيفون">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طرحة شيفون كريب سادة لون بيج ناعم - تناسب جميع المناسبات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">110<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="سامسونج" data-weight="90 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="شاشة مرآة ذكية تتيح رؤية التنبيهات فوراً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e79.jpg" alt="جراب مرآة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية فليب بمرآة ذكية لهواتف سامسونج - تصميم كحلي أنيق</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">190<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="شاومي" data-weight="48 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="امتصاص كامل للصدمات بفضل الزوايا المدعمة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e80.jpg" alt="جراب حماية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية ضد الصدمات بتصميم عصري وخامة متينة لهواتف شاومي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">135<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="كاسيوه" data-weight="150 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="عرض واضح للوقت والحرارة مع منبه دقيق">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e81.jpg" alt="منبه رقمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ساعة منبه رقمية بشاشة LCD تعرض الوقت والتاريخ ودرجة الحرارة</p>
+            <p class="stock-label">👀 لم يتبقى سوى 5</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">250<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="سبايس كيك" data-weight="80 جرام" data-scent="الأعشاب الإيطالية" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="إضافة نكهة إيطالية مميزة وشهية للوجبات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e82.jpg" alt="توابل">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">توابل سبايس كيك إيطالية أصلية - خلطة مميزة لأشهى المأكولات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">75<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="سامسونج" data-weight="168 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="أداء فائق مع كاميرا سينمائية وبطارية تدوم طويلاً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e83.jpg" alt="هاتف سامسونج">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">هاتف سامسونج جالاكسي S23 لون كحلي مطفي - نسخة أصلية</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">32000<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women" data-brand="البركة" data-weight="110 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تساعد على الاسترخاء والذكر بأحجار مريحة لليد">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e84.jpg" alt="سبحة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سبحة صلاة أنيقة 99 حبة مرصعة بالأحجار البيضاء - جودة ممتازة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">160<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="ديفاكتو" data-weight="150 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="تصميم صيفي مبهج وخامة خفيفة تناسب حرارة الجو">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e85.jpg" alt="كارديجان">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كارديجان حريمي طويل بنقوش زرقاء أنيقة - خامة شيفون خفيفة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">450<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="الياسمين" data-weight="450 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="موديل عصري يجمع بين الحشمة والأناقة التامة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e86.jpg" alt="عباية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">عباية حريمي كاجوال بنقوش ورد رمادي وفوشيا - موديل عصري</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">850<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="فون كيس" data-weight="40 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="رسومات بارزة تمنح الهاتف شكلاً جمالياً مميزاً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e87.jpg" alt="جراب بزهور">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية موف فاتح مزين بزهور ورسومات بارزة لهواتف آيفون</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">140<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-brand="مينترا" data-weight="320 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="حفظ الأطعمة في الثلاجة بشكل منظم وآمن وصحي">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e88.jpg" alt="علب ثلاجة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم علب ثلاجة وحفظ طعام بلاستيك - 4 قطع بأحجام متدرجة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="amount">185<sup>00</sup></span>
+                <span class="currency">جنيه</span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="product-card-bazaar" data-category="man" data-brand="جلد طبيعي" data-weight="150 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تنظيم البطاقات والنقود بحجم كلاسيكي صغير">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e89.jpg" alt="محفظة جلد">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">محفظة جلد طبيعي بني كلاسيكية صغيرة الحجم - جودة عالية</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">220<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="كاجوال تريند" data-weight="200 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="مظهر عصري مريح للخروج اليومي">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e90.jpg" alt="تي شيرت حريمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">تي شيرت حريمي كاجوال مطبوع بعبارة عصرية - لون بيج وموف</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">260<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women" data-brand="أروما" data-weight="50 جرام" data-scent="فانيليا وياسمين" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="رائحة فواحة مميزة وثبات عالي يدوم طويلاً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e91.jpg" alt="زيت عطري">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">زيت عطري مركز برائحة الفانيليا والياسمين - ثبات عالي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">125<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="تيك برو" data-weight="100 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تصميم انسيابي مريح لليد وحرية حركة لاسلكية">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e92.jpg" alt="ماوس وايرلس">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ماوس لاسلكي (وايرلس) أبيض بتصميم انسيابي مريح للاستخدام</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">210<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="جاك آند جونس" data-weight="220 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="قطن ناعم مريح ومناسب لجميع الأوقات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e93.jpg" alt="تي شيرت رجالي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">تي شيرت رجالي جاك آند جونس قطن أبيض - جودة عالمية</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">380<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="أمازون بيسك" data-weight="750 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="ملمس صوف ناعم وتدفئة منزلية تامة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e94.jpg" alt="روب شتوي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">روب شتوي رجالي ثقيل مبطن بالفرو الناعم للتدفئة القصوى</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">750<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="فاشن ستور" data-weight="30 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="مظهر فضي رقيق وأنيق يزين القدم">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e95.jpg" alt="خلخال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">خلخال فضي رقيق بتصميم بسيط مع دلاية هلال أنيقة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">85<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="قطونيل" data-weight="400 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="قطن ناعم ومريح ومناسب للنوم والاسترخاء المنزلي">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e96.jpg" alt="بيجامة حريمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">بيجامة حريمي قطن قطعتين بتصميم منقط باللون الرمادي والأبيض</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">350<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="kids" data-brand="بيبي جوي" data-weight="180 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="لا ينطبق" data-benefit="حماية وتصميم مرح مريح ومقاوم للانزلاق للصغار">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e97.jpg" alt="صندل أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كروكس (صندل) أطفال بتصميم سيارة كارتون باللون الوردي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">190<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man elec" data-brand="أوفيس برو" data-weight="80 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="إشارة دقيقة وواضحة جداً أثناء الشرح والتقديم">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e98.jpg" alt="قلم ليزر">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">قلم ليزر أسود قوي متعدد الاستخدامات للمحاضرات والعروض</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">110<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec kids" data-brand="سمارت كيدز" data-weight="90 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="لا ينطبق" data-benefit="عرض رقمي واضح لسهولة تعلم ومعرفة الوقت">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e99.jpg" alt="ساعة أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ساعة يد أطفال رقمية لون روز - تعرض الوقت بدقة وسهلة الاستخدام</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">130<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="فاشن تريند" data-weight="210 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="مرونة عالية بفضل الليكرا ومظهر شبابي مميز">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e100.jpg" alt="تي شيرت مطبوع">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">تي شيرت رجالي أسود بطباعة خلفية عصرية - خامة قطن ليكرا</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">290<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="كيس برو" data-weight="70 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="حماية كاملة من الوجه والظهر مع مظهر فاخر">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e101.jpg" alt="جراب فليب">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية فليب ذكي لهواتف أندرويد - لون كحلي فاخر</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">175<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="شوز ستور" data-weight="600 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="حماية ممتازة من برد الشتاء ومظهر أنيق ومتناسق">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e102.jpg" alt="هاف بوت">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">هاف بوت حريمي شتوي لون جملي (تان) جلد صناعي فاخر</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">520<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="آرمور كيس" data-weight="85 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="امتصاص عالي للصدمات ومسند خلفي لمشاهدة مريحة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e103.jpg" alt="جراب بمسند">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">جراب حماية أسود مدرع مع حلقة (مسند إصبع) خلفية لتثبيت الهاتف</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">160<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="فيلوكس" data-weight="40 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="شحن سريع آمن للأجهزة ونقل بيانات فوري عالي الكفاءة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e104.jpg" alt="كابل شحن">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كابل شحن سريع ونقل بيانات أصلي بلون أبيض - متوافق مع جميع الأجهزة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">95<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="home" data-brand="هوم بوكس" data-weight="500 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="ترتيب وتنظيم الألعاب أو الملابس بغطاء واقي من الأتربة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e105.jpg" alt="صندوق تخزين">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">صندوق تخزين بلاستيك بغطاء ومنقوش برسومات ملونة لتنظيم الغرف</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">125<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="موفمنت" data-weight="250 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="مرونة ممتازة وحرية حركة كاملة أثناء ممارسة التمارين">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e106.jpg" alt="ليجن رياضي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ليجن (بنطلون) حريمي رياضي بنقوش الثعبان الرمادية - خامة مريحة للتمارين</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">340<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women" data-brand="كير برو" data-weight="120 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="نعومة تامة وإزالة لطيفة وخشب متين بوجهين">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e107.jpg" alt="مبرد قدم">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">مبرد قدم خشبي بوجهين لإزالة الجلد الميت والحصول على ملمس ناعم</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">65<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="ستيلا" data-weight="300 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="خامة صيفية خفيفة باردة ومظهر منزلي مبهج وأنيق">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e108.jpg" alt="بيجامة صيفي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم بيجامة حريمي صيفي (توب أصفر وبنطلون منقوش) - مريح وأنيق</p>
+            <p class="stock-label">👀 قطعة واحدة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">390<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="kids" data-brand="جونيور" data-weight="150 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="بشرة حساسة لطيف عليها" data-benefit="قطن صافي يحمي بشرة الطفل ويوفر راحة كاملة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e109.jpg" alt="ملابس أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم داخلي للأطفال (فانلة وشورت) قطن ناعم لون كحلي برسومات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">180<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="home" data-brand="بارتي تايم" data-weight="350 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="تجهيز الحفلات والمناسبات بمظهر جمالي متكامل وبسيط">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e110.jpg" alt="ديكور بالونات">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">مجموعة ديكور حفلات متكاملة (قوس بالونات وردي وذهبي) للمناسبات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">450<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="لوريال باريس" data-weight="400 جرام" data-scent="عطر دريم لونج" data-age="بالغين" data-skin="جميع أنواع البشرة والشعر" data-benefit="ترميم أطراف الشعر الطويل التالف والمجهد وتغذيته">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e111.jpg" alt="شامبو الفيف">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">شامبو لوريال الفيف (Dream Long) لترميم الشعر الطويل المجهد</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">145<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="وينتر ستايل" data-weight="550 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تدفئة شتوية ثقيلة مع تصميم هاي كول عصري">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e112.jpg" alt="سويت شيرت رجالي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سويت شيرت رجالي هاي كول بسحاب جزئي لون بيج - خامة شتوية ثقيلة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">580<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="رويال كلاس" data-weight="800 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="نعومة فائقة بفضل القطيفة وتدفئة ممتازة ومظهر فخم">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e113.jpg" alt="طقم حريمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم استقبال حريمي قطيفة (3 قطع) لون سماوي - مريح وفخم للمنزل</p>
+            <p class="stock-label">👀 لم يتبقى سوى 2</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">890<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man women" data-brand="نيجل كير" data-weight="20 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="جميع أنواع البشرة والأظافر" data-benefit="تسوية وتنعيم وتلميع دقيق للأظافر بجودة الصالونات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e114.jpg" alt="مبرد أظافر">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">مبرد أظافر إسفنجي متعدد الأوجه للبرد والتلميع - جودة احترافية</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">35<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="إيليجانت" data-weight="450 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تصميم أنيق جداً وكعب عريض مريح وثابت في السير">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e115.jpg" alt="صندل كعب">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">صندل حريمي كعب عريض متوسط الطول لون لبني باستيل - تصميم أنيق</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">420<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="women" data-brand="سبورت فاشن" data-weight="700 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="خامة ميلتون ثقيلة لتدفئة مثالية ومظهر كاجوال مريح">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e116.jpg" alt="ترينج حريمي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ترينج حريمي شتوي (هودي وبنطلون) لون كحلي بخامة ميلتون ثقيلة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">650<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="kids" data-brand="كيدز كلوبر" data-weight="400 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="لا ينطبق" data-benefit="طقم شيك ومريح جداً للأطفال مناسب للخروجات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e117.jpg" alt="ملابس أطفال">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم أطفال كاجوال (سويت شيرت أحمر وبنطلون جينز واسع) موديل عصري</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">480<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="home" data-brand="إيزي هوم" data-weight="100 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="انزلاق سلس وسهولة تركيب تامة مع متانة عالية">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e118.jpg" alt="حلقات ستائر">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم حلقات ستائر بلاستيك أبيض متين - سهلة التركيب والانزلاق</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">45<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="ميديكال هيلث" data-weight="250 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="فرش طبي مريح يخفف الضغط على القدمين عند الوقوف">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e119.jpg" alt="كروكس مريح">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">قبقاب (كروكس) طبي مريح جداً للقدمين - متوفر باللونين الأبيض والأسود</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">210<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="home" data-brand="كار زون" data-weight="900 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تهوية ممتازة للظهر وتخفيف التعب والآلام أثناء القيادة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e120.jpg" alt="غطاء مقعد">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">غطاء مقعد سيارة خرز طبي لتهوية الظهر وتخفيف التعب أثناء القيادة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">280<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="home" data-brand="شيف تولز" data-weight="800 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="قاعدة خشبية متينة مستقرة آمنة لتقطيع اللحوم والخضروات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e121.jpg" alt="لوح تقطيع">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">لوح تقطيع مطبخ خشبي متين وسهل التنظيف - مقاس كبير للمهام الشاقة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">165<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="ستريت وير" data-weight="380 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="جيوب جانبية واسعة لتخزين الأغراض وقماش قوي متين">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e122.jpg" alt="بنطلون كارجو">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">بنطلون رجالي كارجو بجيوب جانبية لون بيج - قماش متين وتصميم عصري</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">450<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man elec" data-brand="جلاس برو" data-weight="15 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="حماية قصوى للشاشة من الخدوش والصدمات القوية العنيفة">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e123.jpg" alt="سكرينة حماية">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سكرينة حماية زجاجية (Super Glass) لكامل الشاشة ضد الكسر والخدوش</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">90<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="كومفورت هوم" data-weight="200 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="وزن خفيف وتصميم مغلق يوفر راحة كاملة داخل المنزل">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e124.jpg" alt="شبشب منزلي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">سليبر (شبشب) منزلي مغلق مريح جداً وخفيف الوزن لون رمادي</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">130<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="home" data-brand="هيلثي كير" data-weight="300 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="جميع أنواع البشرة" data-benefit="تخفيف فوري آمن للآلام والتورم بالاستخدام البارد أو الساخن">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e125.jpg" alt="كمادات جل">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">كمادات جل مزدوجة الاستخدام (بارد وساخن) لتخفيف الآلام والتورم</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">85<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="سامر فيبس" data-weight="320 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="طقم صيفي ناعم خفيف الوزن يمنحك شعوراً بالانتعاش">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e126.jpg" alt="ملابس رجالي">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم صيفي رجالي (تي شيرت كحلي وشورت أبيض) خامة قطن خفيفة</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">520<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man elec" data-brand="فيت تراك" data-weight="110 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="متابعة دقيقة للمؤشرات الصحية والأنشطة الرياضية يومياً">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e127.jpg" alt="ساعة سمارت">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">ساعة ذكية رياضية بسوار سيليكون كحلي - تدعم تتبع النشاط الصحي</p>
+            <p class="stock-label">👀 لم يتبقى سوى 3</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">680<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="يوني ستيل" data-weight="210 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="ملمس قطني ناعم جداً ومناسب للمظهر الكاجوال اليومي">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e128.jpg" alt="تي شيرت مخطط">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">تي شيرت رجالي مخطط بالعرض لون زيتي وأبيض - قطن ناعم</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">245<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="elec" data-brand="شيلد برو" data-weight="15 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="حماية شاشة هاتف أوبو بالكامل من البصمات والصدمات">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e129.jpg" alt="واقي شاشة">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">طقم سكرينة حماية كاملة لهاتف أوبو Reno - حماية من الصدمات</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">110<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="product-card-bazaar" data-category="man" data-brand="موف ستايل" data-weight="180 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="خامة مقاومة للماء لحماية أغراضك وتصميم مريح للوسط">
+    <div class="product-image-bazaar">
+        <img src="imgs/bazaar/e130.jpg" alt="شنطة وسط">
+    </div>
+    <div class="product-info-bazaar">
+        <div class="pro-text">
+            <p class="product-title">حقيبة وسط (Waste Bag) لون رمادي بتصميم عصري وخامة مقاومة للماء</p>
+        </div>
+        <div class="prod-pric">
+            <div class="product-price-bazaar">
+                <span class="currency">جنيه</span>
+                <span class="amount">190<sup>00</sup></span>
+            </div>
+            <div class="elnagda">
+              <button class="add-to-cart-btn">+</button>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+</section>
+</main>
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+
+
+
+  <footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

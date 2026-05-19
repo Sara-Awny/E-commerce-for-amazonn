@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+
+
+
+  <main class="mobiles">
+<div class="cloud"></div>
+
+    <aside>
+      <div class="aside-part3">
+        <h3>القسم</h3>
+      </div>
+      <div class="aside-part2">
+        <h3>الجوالات والموبيلات</h3>
+        <ul class="p1">
+            <li><a href="">الفنون والحرف</a></li>
+<li><a href="">ألعاب الأطفال والرضع</a></li>
+<li><a href="">ألعاب البناء والتشييد</a></li>
+<li><a href="">ألعاب هوايات التجميع</a></li>
+<li><a href="">الدمى وإكسسواراتها</a></li>
+<li><a href="">اللعب التظاهري</a></li>
+<li><a href="">إلكترونيات الأطفال</a></li>
+<li><a href="">ألعاب واكسسوارات الألعاب</a></li>
+<li><a href="">التعلم والتعليم</a></li>
+<li><a href="">ألعاب الآلات الموسيقية</a></li>
+<li><a href="">ألعاب مبتكرة وألعاب مضحكة</a></li>
+<li><a href="">مجسمات اللعب والمركبات</a></li>
+<li><a href="">المركبات</a></li>
+<li><a href="">ألعاب محشوة</a></li>
+<li><a href="">دمى التحريك بالأيادي ومسرح دمى التحريك بالأيادي</a></li>
+<li><a href="">أحجيات</a></li>
+<li><a href="">ألعاب جهاز التحكم وألعاب التطبيقات</a></li>
+<li><a href="">الرياضة والأنشطة الخارجية</a></li>
+        </ul>
+      </div>
+      <div class="aside-part3">
+        <h3>مؤهل للحصول على شحن مجاني</h3>
+        <a href=""><SPan><div class="square"></div>الشحن المجاني</SPan><br> يحصل جميع المستخدمين على شحن مجاني للطلبات التي تشحن من قبل أمازون</a>
+      </div>
+      <div class="aside-part3">
+        <h3>يوم التوصيل</h3>
+        <a href=""><SPan><div class="square"></div>احصل عليها اليوم</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>احصل عليها غداً</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <a href=""><span><div class="square"></div>ليجو</span></a><br>
+<a href=""><span><div class="square"></div>Wonka</span></a><br>
+<a href=""><span><div class="square"></div>Hcusus</span></a><br>
+<a href=""><span><div class="square"></div>TOYS LAND</span></a><br>
+<a href=""><span><div class="square"></div>بيبرا</span></a><br>
+<a href=""><span><div class="square"></div>هايليتاو</span></a><br>
+<a href=""><span><div class="square"></div>Next store</span></a><br>
+<a href=""><span><div class="square"></div>كيدززون</span></a><br>
+<a href=""><span><div class="square"></div>اخرى</span></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الحالة</h3>
+        <a href=""><SPan><div class="square"></div>جديد</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مستخدم</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>آراء العميل</h3>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <a href="">وأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>السعر</h3>
+        <a href="">حتى 25 جنيه</a><br>
+<a href="">25 إلى 50 جنيه</a><br>
+<a href="">50 إلى 100 جنيه</a><br>
+<a href="">100 إلى 200 جنيه</a><br>
+<a href="">200 إلى 300 جنيه</a><br>
+<a href="">300 إلى 400 جنيه</a><br>
+<a href="">400 جنيه فأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>العروض والتخفيضات</h3>
+        <a href="">مهرجان عروض أمازون</a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامات التجارية المتميزة في الألعاب والألعاب</h3>
+        <a href="">العلامات التجارية المتميزة</a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>تشحن من قبل أمازون</h3>
+        <a href=""><SPan><div class="square"></div> يشحن من قبل أمازون</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الشخصيات</h3>
+        <a href=""><span><div class="square"></div>آريل</span></a><br>
+<a href=""><span><div class="square"></div>الأفنجرز</span></a><br>
+<a href=""><span><div class="square"></div>أليس في بلاد العجائب</span></a><br>
+<a href=""><span><div class="square"></div>ايرن مان</span></a><br>
+<a href=""><span><div class="square"></div>بات مان</span></a><br>
+<a href=""><span><div class="square"></div>باربي</span></a><br>
+<a href=""><span><div class="square"></div>باكوغان</span></a><br>
+<a href=""><span><div class="square"></div>باو باترول</span></a><br>
+<a href=""><span><div class="square"></div>بن تن</span></a><br>
+<a href=""><span><div class="square"></div>بوكيمون</span></a><br>
+<a href=""><span><div class="square"></div>بيبا بيغ</span></a><br>
+<a href=""><span><div class="square"></div>بينوكيو</span></a><br>
+<a href=""><span><div class="square"></div>ترانسفورمرز</span></a><br>
+<a href=""><span><div class="square"></div>توي ستوري</span></a><br>
+<a href=""><span><div class="square"></div>ثور</span></a><br>
+<a href=""><span><div class="square"></div>حرب النجوم</span></a><br>
+<a href=""><span><div class="square"></div>دراغون بول زد</span></a><br>
+<a href=""><span><div class="square"></div>دونالد دك</span></a><br>
+<a href=""><span><div class="square"></div>رابونزيل</span></a><br>
+<a href=""><span><div class="square"></div>سبايدرمان</span></a><br>
+<a href=""><span><div class="square"></div>سبونج بوب سكوير بانتس</span></a><br>
+<a href=""><span><div class="square"></div>سكوبي دو</span></a><br>
+<a href=""><span><div class="square"></div>سندريلا</span></a><br>
+<a href=""><span><div class="square"></div>سنوبي</span></a><br>
+<a href=""><span><div class="square"></div>سوبر مان</span></a><br>
+<a href=""><span><div class="square"></div>سيارات</span></a><br>
+<a href=""><span><div class="square"></div>غارفيلد</span></a><br>
+<a href=""><span><div class="square"></div>لعبة بي بلايد</span></a><br>
+<a href=""><span><div class="square"></div>مارفل</span></a><br>
+<a href=""><span><div class="square"></div>ماي ليتل بوني</span></a><br>
+<a href=""><span><div class="square"></div>ماين كرافت</span></a><br>
+<a href=""><span><div class="square"></div>مونستر هاي</span></a><br>
+<a href=""><span><div class="square"></div>ميكي ماوس</span></a><br>
+<a href=""><span><div class="square"></div>ميني ماوس</span></a><br>
+<a href=""><span><div class="square"></div>مينيونز</span></a><br>
+<a href=""><span><div class="square"></div>هاري بوتر</span></a><br>
+<a href=""><span><div class="square"></div>هالك</span></a><br>
+<a href=""><span><div class="square"></div>ولفيرين</span></a><br>
+<a href=""><span><div class="square"></div>وندر ومن</span></a><br>
+<a href=""><span><div class="square"></div>يو غي يو</span></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العمر</h3>
+        <a href=""><span><div class="square"></div>من 0 سنة إلى سنة واحدة</span></a><br>
+<a href=""><span><div class="square"></div>0 إلى سنتين</span></a><br>
+<a href=""><span><div class="square"></div>من سنة إلى سنتين</span></a><br>
+<a href=""><span><div class="square"></div>3 إلى 4 سنوات</span></a><br>
+<a href=""><span><div class="square"></div>من 5 إلى 7 سنوات</span></a><br>
+<a href=""><span><div class="square"></div>8 إلى 11 سنة</span></a><br>
+<a href=""><span><div class="square"></div>12 إلى 15 سنة</span></a><br>
+<a href=""><span><div class="square"></div>16 سنة وأكثر</span></a>
+      </div>
+      <div class="aside-part3">
+        <h3>البائع</h3>
+        <a href=""><span><div class="square"></div>Amazon.eg</span></a><br>
+<a href=""><span><div class="square"></div>Dream City Toys</span></a><br>
+<a href=""><span><div class="square"></div>Hamleys-Egypt</span></a><br>
+<a href=""><span><div class="square"></div>Toy World Egypt</span></a><br>
+<a href=""><span><div class="square"></div>S.E.V.O</span></a><br>
+<a href=""><span><div class="square"></div>Toyagator Toys</span></a><br>
+<a href=""><span><div class="square"></div>souq elarab</span></a>
+      </div>
+      <div class="aside-part3">
+        <h3>التوفر</h3>
+        <a href=""><SPan><div class="square"></div>في المخزون فقط</SPan></a>
+      </div>
+    </aside>
+
+    <div class="main-mobile">
+      <div class="fushion-imgs">
+        <h2>دمى وألعاب</h2>
+        <div class="img-fushion img-toys">
+          <img src="imgs/toys/a1.jpg" alt="">
+          <img src="imgs/toys/a2.jpg" alt="">
+        </div>
+      </div>
+      <div class="type-homec">
+        <h2>تسوق حسب الفئة</h2>
+        <div class="type-imgs">
+          <img src="imgs/toys/b1.jpg" alt="">
+          <img src="imgs/toys/b2.jpg" alt="">
+          <img src="imgs/toys/b3.jpg" alt="">
+          <img src="imgs/toys/b4.jpg" alt="">
+          <img src="imgs/toys/b5.jpg" alt="">
+          <img src="imgs/toys/b6.jpg" alt="">
+          <img src="imgs/toys/b7.jpg" alt="">
+          <img src="imgs/toys/b8.jpg" alt="">
+        </div>
+      </div>
+      <div class="type-homec">
+        <h2>تسوق الألعاب بأسعار مناسبة</h2>
+        <div class="toys-imgs">
+          <img src="imgs/toys/c1.jpg" alt="">
+          <img src="imgs/toys/c2.jpg" alt="">
+          <img src="imgs/toys/c3.jpg" alt="">
+          <img src="imgs/toys/c4.jpg" alt="">
+          <img src="imgs/toys/c5.jpg" alt="">
+          <img src="imgs/toys/c6.jpg" alt="">
+        </div>
+      </div>
+      <div class="type-homec">
+        <h2>أفضل الماركات</h2>
+        <div class="toys-images">
+          <img src="imgs/toys/d1.jpg" alt="">
+          <img src="imgs/toys/d2.jpg" alt="">
+          <img src="imgs/toys/d3.jpg" alt="">
+          <img src="imgs/toys/d4.jpg" alt="">
+          <img src="imgs/toys/d5.jpg" alt="">
+          <img src="imgs/toys/d6.png" alt="">
+          <img src="imgs/toys/d7.jpg" alt="">
+          <img src="imgs/toys/d8.jpg" alt="">
+          <img src="imgs/toys/d9.jpg" alt="">
+          <img src="imgs/toys/d10.jpg" alt="">
+        </div>
+      </div>
+        <div class="title-mob">
+            <a href=""><p> 12-12 من 60,000 نتائج ل<span> دمى وألعاب</span></p></a>
+        </div>
+        <div class="card-mob card-fash">
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e1.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">لعبة شطرنج مغناطيسية مع 20 قطعة حجر لعدد 2 إلى 4 لاعبين ممتعة للأسرة ومناسبة كهدية للأطفال والبالغين من الجنسين</h3>
+    <div class="rating">
+      <span>4.8</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 2 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>65</sup>138 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 6 سنوات فأكثر</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e2.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">ألعاب مونتيسوري للأولاد والبنات من سن 1 - 3 سنوات، ألعاب خشبية للفرز والتركيب للأطفال في مرحلة ما قبل المدرسة، ألعاب تعليمية، ألعاب تركيب للتعرف على الألوان، هدية أحجية</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>80</sup>88 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 18 شهور - 3 سنوات</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e3.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">لعبة كريتيف للاطفال بتصميم فك واسنان التمساح الذي يعض الاصبع لعبة مسلية</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>95 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="offer">خيارات أخرى للشراء</p>
+    <p>76.73 جنيه<span class="use">(6 العروض المستعملة و الجديدة)</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e4.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">صلصال للأطفال مكون من 12 لون من كارلور، صلصال سحري يجف بالهواء وخفيف الوزن وغير سام مع 3 أدوات للعب والحرف الابداعية للأطفال في الحضانة والمدرسة للأطفال من عم</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>35 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 14 سنوات فأكثر</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e5.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">اسبورة سحرية للأطفال مقاس 8.5 بوصة جينيريك، تابلت تفاعلي LCD للكتابة والرسم مع زر مسح فوري، العاب تعليمية للبنات والاولاد، (احمر وازرق)لوحة رسم الكترونية</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>58 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 14 سنوات فأكثر</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e6.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">ألعاب مونتيسوري مضحكة للأطفال بعمر سنة إلى 3 سنوات من كيدززون، ألعاب خشبية للفرز والتكديس للأطفال الصغار من سن 1-3 سنوات، بازل تعليمي للأطفال في مرحلة ما قبل المدرسة (4 أشكال)</h3>
+    <div class="rating">
+      <span>4.8</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 2 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>65 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 0 - 3 سنوات</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e7.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">سجادة مائية قابلة للنفخ لوقت الحبو للأطفال من كيدز زون- ألعاب حسية للرضع والأطفال الصغار لأنشطة التطور المبكر | مناسبة لعمر 3 إلى 12 شهر (70 × 51)</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>88 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="offer">خيارات أخرى للشراء</p>
+    <p>87.73 جنيه<span class="use">(10 العروض المستعملة و الجديدة)</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e8.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">بطاقات فلاش تعليمية للأطفال باللغة الإنجليزية واللغة العربية لتعلم الحروف العربية من مينمر، 224 كلمة أساسية مرئية، ألعاب الأطفال الصغار لتعلم اللغة العربية</h3>
+    <div class="rating">
+      <span>4.8</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 2 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>189 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 3 سنوات فأكثر</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e9.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">لعبة تعليمية خشبية للأطفال اوكتاف نوك اون ذا بيانو بيت اكسيليفون</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>79 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع<span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 36 شهور - 10 سنوات</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e10.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">ألعاب كرات المحيط البلاستيكية الناعمة - 50 قطعة</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>75 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع<span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 14 سنوات فأكثر</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e11.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">مجموعة من 4/10 قطع من كيدزون على شكل زرافة مزودة بكوب شفط تلسكوبي باضاءة LED، العاب فدجيت تلسكوبية متغيرة الشكل، انابيب بوب العاب حسية للبنات والاولاد هدية للاطفال</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>70</sup>114 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 3 شهور - 3 سنوات</p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/toys/e12.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">كتاب تلوين مائي سحري للأطفال من كاكونوكي، 5 قطع، كتب تلوين قابلة لإعادة الاستخدام للأطفال لا تسبب الفوضى، مع أقلام مائية للأولاد والبنات بعمر 3 و4 و5 و6 سنوات، التصميم ب</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>152 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+    <p class="date">الأعمار: 14 سنوات فأكثر</p>
+  </div>
+          </div>
+      </div>
+        <div class="res-card">
+          <a href="">عرض كل النتائج</a>
+        </div>
+
+    </div>
+
+
+     
+    
+
+  </main>
+  
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+
+
+
+
+
+
+<footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

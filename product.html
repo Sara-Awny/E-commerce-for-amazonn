@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+  <!-- home -->
+  <main class="main">
+    <div class="cloud"></div>
+    <div class="productpage-container">
+
+      <section class="productpage-right-column">
+            <div class="productpage-thumbnails-wrapper">
+                <img id="thumb-1" src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=150" class="productpage-thumb active" alt="صورة مصغرة 1" onclick="changeProductImage(this)">
+                <img id="thumb-2" src="https://images.unsplash.com/photo-1608248597481-496100c8c836?w=150" class="productpage-thumb" alt="صورة مصغرة 2" onclick="changeProductImage(this)">
+            </div>
+            <div class="productpage-main-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600" id="productpage-main-img" alt="صورة المنتج الرئيسية">
+            </div>
+        </section>
+        <main class="productpage-center-column">
+            <h1 class="productpage-title">مزيل مكياج ميسيلار ووتر هايدجين للوجه والشفاه والعينين 250 مل من انفينيتي</h1>
+            <a href="#" class="productpage-brand-link">العلامة التجارية: انفينيتي ناتشورالز</a>
+            <hr class="productpage-divider">
+            <div class="productpage-discount-section">
+                <span class="productpage-discount-percent">-25%</span>
+                <span class="productpage-current-price">165.00 جنيه</span>
+            </div>
+            <div class="productpage-old-price">السعر السابق: <span>220.00 جنيه</span></div>
+            <div class="productpage-offers-section">
+              <a href="">ارجاع مجاني</a>
+              <div class="productpage-tax-inc">الأسعار تشمل ضريبة القيمة المضافة</div>
+                <div class="productpage-offer-item">
+                  <p>تسجيل الدخول للاستفادة من الكوبون.</p> <span class="productpage-badge">خصم 10%</span> max EGP1000| ValU Prepaid Cards. أدخل رمز VALU10 عند إتمام عملية الشراء. خصم من أمازون <a href="">الشروط</a>
+                </div>
+                <div class="productpage-offer-item">
+                  <p>تسجيل الدخول للاستفادة من الكوبون.</p> <span class="productpage-badge">خصم 10%</span> مع بطاقات ADIB المغطاة. أدخل رمز ADIB10 عند إتمام عملية الشراء. خصم من أمازون. <a href="">الشروط</a>
+                </div>
+                <div class="productpage-offer-item">
+                  <p>تسجيل الدخول للاستفادة من الكوبون.</p> <span class="productpage-badge">خصم 10%</span> حتى 200 ج.م. | QNB الائتمانية. أدخل رمز QNBC10 عند إتمام عملية الشراء. خصم من أمازون. <a href="">الشروط</a>
+                </div>
+                <div class="productpage-offer-item">
+                  <p>تسجيل الدخول للاستفادة من الكوبون.</p> <span class="productpage-badge">خصم 10%</span> off NBE Visa Platinum Credit Cards. أدخل رمز NBEMAY250 عند إتمام عملية الشراء. خصم من أمازون. <a href="">الشروط</a>
+                </div>
+            </div>
+
+          <div class="productpage-imagestext">
+            <div>
+                  <img src="imgs/product/icon-amazon-delivered._CB403797073_.png" alt="">
+                <p>الدفع نقداً عند الاستلام</p>
+            </div>
+              <div>
+                  <img src="imgs/product/icon-cod._CB638858551_.png" alt="">
+                <p>15 يوم للإرجاع</p>
+              </div>
+              <div>
+                  <img src="imgs/product/icon-returns._CB403797073_.png" alt="">
+                <p>توصيل مجاني</p>
+              </div>
+              <div>
+                  <img src="imgs/product/icon-secure-transaction._CB414468582_.png" alt="">
+                <p>تشحن من أمازون</p>
+              </div>
+              <div>
+                  <img src="imgs/product//trust_icon_free_shipping_81px._CB590597072_.png" alt="">
+                <p>معاملتك آمنة</p>
+              </div>
+          </div>
+          <hr class="productpage-divider">
+            <table class="productpage-details-table">
+                <tr>
+                    <td>اسم العلامة التجارية</td>
+                    <td class="table-brand">انفينيتي ناتشورالز</td>
+                </tr>
+                <tr>
+                    <td>وزن السلعة</td>
+                    <td class="table-weight">250 جرام</td>
+                </tr>
+                <tr>
+                    <td>رائحة</td>
+                    <td class="table-scent">أزهار</td>
+                </tr>
+                <tr>
+                    <td>الفئة العمرية</td>
+                    <td class="table-age">بالغين</td>
+                </tr>
+                <tr>
+                    <td>نوع البشرة</td>
+                    <td class="table-skin">الكل</td>
+                </tr>
+                <tr>
+                    <td>فوائد المنتج</td>
+                    <td class="table-benefit">توحيد اللون</td>
+                </tr>
+            </table>
+        </main>
+
+        <aside class="productpage-left-column">
+            <div class="productpage-price-box">
+                <div class="productpage-main-price">165<sup>00</sup><sup>جنيه</sup> </div>
+                <div class="productpage-delivery-status">إرجاع مجاني</div>
+                <p class="productpage-delivery-date">توصيل مجاني <b>الثلاثاء، 19 مايو</b> على طلبك الأول</p>
+                <p class="productpage-fast-delivery">أو توصيل أسرع <b>اليوم 5 م</b>. قم بالطلب خلال 6 ساعات</p>
+                <p class="productpage-fast-home"><i class="fa-solid fa-location-dot"></i>  التوصيل إلى New Cairo City - تحديث الموقع</p>
+                <div class="productpage-availability">متوفر</div>
+                <select class="productpage-quantity-select">
+                    <option>الكمية: 1</option>
+                    <option> 2</option>
+                    <option> 3</option>
+                    <option> 4</option>
+                    <option> 5</option>
+                    <option> 6</option>
+                    <option> 7</option>
+                    <option> 8</option>
+                    <option> 9</option>
+                    <option> 10</option>
+                    <option> 11</option>
+                    <option> 12</option>
+                    <option> 13</option>
+                    <option> 14</option>
+                    <option> 15</option>
+                    <option> 16</option>
+                    <option> 17</option>
+                    <option> 18</option>
+                    <option> 19</option>
+                    <option> 20</option>
+                    <option> 21</option>
+                    <option> 22</option>
+                    <option> 23</option>
+                    <option> 24</option>
+                    <option> 25</option>
+                    <option> 26</option>
+                    <option> 27</option>
+                    <option> 28</option>
+                    <option> 29</option>
+                    <option> 30</option>
+                </select>
+                <button class="productpage-btn-add">إضافة إلى عربة التسوق</button>
+                <button class="productpage-btn-buy">اشتر الآن</button>
+                <div class="productpage-shipping-info">
+                    <p>الشحن من: <span>Amazon</span></p>
+                    <p>الدفع: <span>معاملتك امنه</span></p>
+                </div>
+                <hr class="productpage-divider">
+                <a href="signin.html" class="productpage-btn-list">أضف إلى القائمة</a>
+            </div>
+        </aside>
+        
+    </div>
+  </main>
+
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+  
+<!-- FOOter -->
+  <footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>

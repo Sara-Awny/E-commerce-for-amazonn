@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+  <nav class="today-header">
+      <ul class="today-links">
+        <li><a href="#" class="un-today"">عروض اليوم</a></li>
+        <li><a href="#">أشتر أكتر ووفّر</a></li>
+        <li><a href="#">الكوبونات</a></li>
+      </ul>
+  </nav>
+  <div class="slider-today">
+      <button class="next-today"><i class="fa-solid fa-chevron-right"></i></button>
+      <div class="content-slider-today">
+        <a href="#" class="filter-link" data-filter="started-today">بدأت النهارده</a>
+    <a href="#" class="filter-link" data-filter="ending-today">تخلص النهارده</a>
+    <a href="#" class="filter-link" data-filter="trending">تريند على أمازون</a>
+    <a href="#" class="filter-link" data-filter="flash-deals">عروض فلاش</a>
+    <a href="#" class="filter-link" data-filter="last-chance">عروض آخر فرصة</a>
+    <a href="#" class="filter-link" data-filter="coupons">كوبونات</a>
+    <a href="#" class="filter-link" data-filter="supermarket">السوبرماركت</a>
+    <a href="#" class="filter-link" data-filter="health-care">الصحة والعناية الشخصية</a>
+    <a href="#" class="filter-link" data-filter="home-furniture">المنزل والأثاث</a>
+    <a href="#" class="filter-link" data-filter="kitchen">المطبخ</a>
+    <a href="#" class="filter-link" data-filter="computers">الكمبيوتر وملحقاته</a>
+    <a href="#" class="filter-link" data-filter="fashion">الموضة</a>
+    <a href="#" class="filter-link" data-filter="electronics">الإلكترونيات</a>
+    <a href="#" class="filter-link" data-filter="beauty">الجمال</a>
+    <a href="#" class="filter-link" data-filter="mobiles">الموبايلات وملحقاتها</a>
+    <a href="#" class="filter-link" data-filter="kids">الأطفال</a>
+    <a href="#" class="filter-link" data-filter="toys">الألعاب</a>
+    <a href="#" class="filter-link" data-filter="appliances">الأجهزة المنزلية</a>
+    <a href="#" class="filter-link" data-filter="office">مستلزمات المكاتب</a>
+    <a href="#" class="filter-link" data-filter="bags">الشنط والمحافظ</a>
+    <a href="#" class="filter-link" data-filter="tools">العدد والأدوات</a>
+    <a href="#" class="filter-link" data-filter="automotive">السيارات</a>
+    <a href="#" class="filter-link" data-filter="outdoor">الأنشطة الخارجية</a>
+    <a href="#" class="filter-link" data-filter="sports">مستلزمات الرياضة</a>
+    <a href="#" class="filter-link" data-filter="video-games">ألعاب الفيديو</a>
+    <a href="#" class="filter-link" data-filter="books">الكتب</a>
+    <a href="#" class="filter-link" data-filter="price-90">أقل سعر خلال ٩٠ يوم</a>
+    <a href="#" class="filter-link" data-filter="price-60">أقل سعر خلال ٦٠ يوم</a>
+    <a href="#" class="filter-link" data-filter="price-30">أقل سعر خلال ٣٠ يوم</a>
+    <a href="#" class="filter-link" data-filter="cameras">الكاميرات</a>
+      </div>
+      <button class="prev-today"></i><i class="fa-solid fa-chevron-left"></i></button>
+  </div>
+  <main class="today-main">
+    <div class="cloud"></div>
+    <aside>
+      <div class="aside-part3">
+    <h3 class="filter-title-today">القسم</h3>
+    <div class="filter-group-today">
+        <label class="filter-item-today">
+            <input type="radio" name="category" data-filter="all" checked>
+            <span class="custom-radio"></span>الكل
+        </label>
+        <label class="filter-item-today">
+            <input type="radio" name="category" data-filter="tools">
+            <span class="custom-radio"></span>أدوات وتحسين المنزل
+        </label>
+        <label class="filter-item-today">
+            <input type="radio" name="category" data-filter="fashion">
+            <span class="custom-radio"></span>أزياء
+        </label>
+        <label class="filter-item-today">
+            <input type="radio" name="category" data-filter="others">
+            <span class="custom-radio"></span>أشياء أخرى
+        </label>
+        <label class="filter-item-today">
+            <input type="radio" name="category" data-filter="music">
+            <span class="custom-radio"></span>آلات موسيقية
+        </label>
+        
+        <div id="extra-categories" class="hidden-categories">
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="toys">
+                <span class="custom-radio"></span>ألعاب الفيديو
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="electronics">
+                <span class="custom-radio"></span>إلكترونيات
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="beauty">
+                <span class="custom-radio"></span>التجميل
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="supermarket">
+                <span class="custom-radio"></span>السوبر ماركت
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="automotive">
+                <span class="custom-radio"></span>السيارات
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="crafts">
+                <span class="custom-radio"></span>الفنون والحرف
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="health-care">
+                <span class="custom-radio"></span>المنتجات الصحية والمنزلية
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="office">
+                <span class="custom-radio"></span>المنتجات المكتبية
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="kitchen">
+                <span class="custom-radio"></span>المنزل والمطبخ
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="sports">
+                <span class="custom-radio"></span>بضائع رياضية
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="garden">
+                <span class="custom-radio"></span>حديقة
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="kids">
+                <span class="custom-radio"></span>دمى وألعاب
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="industrial">
+                <span class="custom-radio"></span>صناعي وعلمي
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="books">
+                <span class="custom-radio"></span>كتب
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="pets">
+                <span class="custom-radio"></span>مستلزمات الحيوانات الأليفة
+            </label>
+            <label class="filter-item-today">
+                <input type="radio" name="category" data-filter="baby-products">
+                <span class="custom-radio"></span>منتجات الأطفال
+            </label>
+        </div> </div> <button id="toggle-categories" class="see-more-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-chevron-down icon-sm"></i>
+        <span class="btn-text">عرض المزيد</span>
+    </button>
+      </div>
+      <div class="aside-part3">
+    <h3 class="filter-title-today">العلامة التجارية</h3>
+    <div class="filter-group-brands">
+        <!-- أول 4 علامات ظاهرة -->
+        <label class="filter-item-brand">
+            <input type="checkbox" name="brand">
+            <span class="square"></span> جي تى فى
+        </label>
+        <label class="filter-item-brand">
+            <input type="checkbox" name="brand">
+            <span class="square"></span> سامسونج
+        </label>
+        <label class="filter-item-brand">
+            <input type="checkbox" name="brand">
+            <span class="square"></span> دايس
+        </label>
+        <label class="filter-item-brand">
+            <input type="checkbox" name="brand">
+            <span class="square"></span> اديداس
+        </label>
+        <!-- باقي العلامات مخفية -->
+        <div id="brand-extra" class="hidden-categories">
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> شاومي</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> اورايمو</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> ISTANBUL MODEL</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> Nileton</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> Levi's</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> وايت كلاسيك</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> امبيريو ارماني</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> Tetra Hydro</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> CardoO</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> نسكافيه دولتشي غوستو</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> دانيال ولينغتون</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> Mintra Office</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> 3D Computer Center</label>
+            <label class="filter-item-brand"><input type="checkbox"><span class="square"></span> نيو بالانس</label>
+        </div>
+    </div>
+    <!-- زرار العرض الخاص بالعلامات التجارية -->
+    <button id="toggle-brands" class="see-more-btn" onclick="toggleBrands()">
+        <i class="fa-solid fa-chevron-down icon-sm"></i>
+        <span class="btn-text">عرض المزيد</span>
+    </button>
+      </div>
+      <div class="aside-part3">
+        <h3>آراء العميل</h3>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <a href="">وأكثر</a>
+      </div>
+      <div class="range-container">
+    <h3 class="range-title">السعر</h3>
+    <div class="range-values">
+        <span id="price-min">0 جنيه</span>
+        <span class="separator">–</span>
+        <span id="price-max">138,500 جنيه</span>
+    </div>
+    <div class="slider-price-wrapper">
+        <input type="range" id="input-min" min="0" max="138500" value="0">
+        <input type="range" id="input-max" min="0" max="138500" value="138500">
+    </div>
+      </div>
+      <div class="aside-part3">
+        <h3 class="filter-title-today">برامج برايم</h3>
+        <label class="filter-item-brand">
+            <input type="checkbox" name="brand">
+            <span class="square"></span>برايم حصري
+        </label>
+      </div>
+      
+    </aside>
+
+    <div class="main-today">
+      <div class="product-card-today" data-category="fashion started-today ending-today trending flash-deals last-chance coupons" data-brand="اسطنبول" data-weight="180 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="راحة فائقة بفضل القطن والصوف المرن (ليكرا)">
+    <div class="image-container-today">
+        <img class="prod-img" src="imgs/today/a1.jpg" alt="T-shirt">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 15%</div>
+            <div class="text-badge-today">عرض لمدة محدودة </div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">299<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">350.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">تي شيرت بأكمام قصيرة ورقبة V للرجال من اسطنبول موديل، عبوة من 1 قطعة، تي شيرت سادة، 95% قطن و5% سباندكس (ليكرا)، قصة كلاسيك</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="electronics started-today ending-today trending flash-deals last-chance coupons" data-brand="تيك ساوند" data-weight="50 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="حرية حركة وصوت ستيريو عالي الدقة مع شاشة رقمية">
+    <div class="image-container-today">
+        <img src="imgs/today/41-gyarnepL._AC_SX300_SY300_QL70_ML2_.jpg" alt="Earbuds">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 20%</div>
+            <div class="text-badge-today">عرض لمدة محدودة</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">449<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">560.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">سماعات اذن داخلية لاسلكية بلوتوث 5.3 مع ميكروفون مدمج، شاشة LED رقمية، وقت تشغيل 40 ساعة، صوت ستيريو عالي الدقة، اسود</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="kids started-today ending-today trending flash-deals last-chance coupons" data-brand="بيبي كير" data-weight="35 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="بشرة حساسة لطيف عليها" data-benefit="تصميم طبي مريح وآمن تماماً لنمو الأسنان واللثة بشكل صحي">
+    <div class="image-container-today">
+        <img src="imgs/today/41rkIRJKOCL._AC_SY300_SX300_QL70_ML2_.jpg" alt="Pacifier">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 10%</div>
+            <div class="text-badge-today">أفضل اختيار</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">85<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">95.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">لهاية اطفال سيليكون طبية مع مشبك وسلسلة واقية، خالية من BPA، تصميم مريح لنمو الاسنان واللثة بشكل صحي، لون ازرق</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="trending started-today ending-today trending flash-deals last-chance coupons" data-brand="بوز آند بالز" data-weight="40 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="جميع أنواع البشرة" data-benefit="مظهر عصري مبهج ومقاس قابل للتعديل مع جرس زينة">
+    <div class="image-container-today">
+        <img src="imgs/today/51OPZ5DNsLL._AC_SY300_SX300_QL70_ML2_.jpg" alt="Pet Collar">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 15%</div>
+            <div class="text-badge-today">عرض خاص</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">120<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">145.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">طوق قطط وكلاب صغيره بتصميم زهرة وردية، قابل للتعديل، مصنوع من نسيج ناعم مع جرس صغير للزينة، متين وعصري</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="fashion started-today ending-today trending flash-deals last-chance coupons" data-brand="موفمنت" data-weight="240 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="نسيج مرن وسريع الجفاف يوفر مرونة تامة أثناء التمارين">
+    <div class="image-container-today">
+        <img src="imgs/today/61cmbZpTWjL._AC_SX679_.jpg" alt="Leggings">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 30%</div>
+            <div class="text-badge-today">عرض الجمعة</div>
+        </div>
+        <div class="price-row-today">
+            <div class="prod-price">399<sup>00</sup><sup>جنيه</sup></div>
+            <p>سعر القائمة:<span class="list-price-today">570.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">بنطلون ليجن حريمي ضيق بخصر مرتفع للتمارين الرياضية واليوجا، نسيج مرن وسريع الجفاف، لون اسود كلاسيك</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="electronics started-today ending-today trending flash-deals last-chance coupons" data-brand="سامسونج" data-weight="25000 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="جودة عرض 4K فائقة وتجربة ذكية متكاملة مع ريموت صوتي">
+    <div class="image-container-today">
+        <img src="imgs/today/61CsZMwg42L._AC_SX522_.jpg" alt="Samsung TV">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 25%</div>
+            <div class="text-badge-today">عرض لمرة واحدة</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">33,499<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">44,499.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">تلفزيون سامسونج سمارت 65 بوصة نيو QLED بدقة 4K مع ريموت كنترول بوظيفة المساعد الصوتي وتطبيقات مدمجة</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="tools started-today ending-today trending flash-deals last-chance coupons" data-brand="جاردن برو" data-weight="350 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="توزيع مزدوج للمياه من صنبور واحد مع صمامات تحكم متينة">
+    <div class="image-container-today">
+        <img src="imgs/today/61GR2mRiuYL._AC_SX679_.jpg" alt="Valve">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 12%</div>
+            <div class="text-badge-today">متوفر حالياً</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">215<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">245.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">موزع مياه ثنائي الاتجاه على شكل حرف Y، وصلة صنبور نحاسية شديدة التحمل مع صمامات اغلاق فردية للحديقة والغسالة</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="home-furniture started-today ending-today trending flash-deals last-chance coupons" data-brand="النساجون" data-weight="6500 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="ملمس ناعم دافئ ومظهر هندسي موديل أنيق وثبات ضد الانزلاق">
+    <div class="image-container-today">
+        <img src="imgs/today/61HEWbka4VL._AC_SL1024_.jpg" alt="Rug">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 18%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">850<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">1,035.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">سجادة غرفة معيشة مودرن ناعمة مقاس 160×230 سم، تصميم هندسي بلون أزرق داكن، سهلة التنظيف ومضادة للانزلاق</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="sports started-today ending-today trending flash-deals last-chance coupons" data-brand="أديداس" data-weight="310 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="توسيد Cloudfoam يخفف الضغط ويوفر راحة قصوى أثناء الجري">
+    <div class="image-container-today">
+        <img src="imgs/today/61k6pM8xe4L._AC_SY695_.jpg" alt="Adidas">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 22%</div>
+            <div class="text-badge-today">الأكثر مبيعاً</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">2,450<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">3,140.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حذاء جري دورامو من أديداس للرجال، خفيف الوزن مع توسيد Cloudfoam لراحة قصوى أثناء التمارين، كحلي وأبيض</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="beauty started-today ending-today trending flash-deals last-chance coupons" data-brand="بيوتي جلوز" data-weight="45 جرام" data-scent="فواكه خفيفة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="ترطيب عميق بزبده الشيا ولمعان فائق يدوم طويلاً بدون لزوجة">
+    <div class="image-container-today">
+        <img src="imgs/today/61lRQzSCenL._AC_SX679_.jpg" alt="Lip Gloss">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 10%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">320<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">355.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">ملمع شفاه سائل بلمعة فائقة، تركيبة غير لاصقة تدوم طويلاً مع ترطيب عميق بزبده الشيا، لون نود دافئ</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="books started-today ending-today trending flash-deals last-chance coupons" data-brand="دار المعرفة" data-weight="600 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="لا ينطبق" data-benefit="تنمية السلوكيات الإيجابية والذكاء الاجتماعي من خلال قصص مصورة">
+    <div class="image-container-today">
+        <img src="imgs/today/61rudjEsmkL._SL1000_.jpg" alt="Kids Books">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 15%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">145<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">170.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">مجموعة قصص أطفال تعليمية مصورة (4 كتب)، تهدف لتنمية السلوكيات الإيجابية والذكاء الاجتماعي للأطفال</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="mobiles started-today ending-today trending flash-deals last-chance coupons" data-brand="أنكر" data-weight="60 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="شحن سريع 60 وات فائق السرعة ومتانة قصوى بفضل النايلون المجدول">
+    <div class="image-container-today">
+        <img src="imgs/today/61XkMNN06hL._SX522_.jpg" alt="Cable">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 12%</div>
+            <div class="text-badge-today">شحن سريع</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">185<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">210.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">كابل شحن سريع USB-C إلى USB-C بقدرة 60 وات، طول 1 متر، مغطى بالنايلون المجدول لمتانة عالية، أسود</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="outdoor started-today ending-today trending flash-deals last-chance coupons" data-brand="بست واي" data-weight="2100 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="جميع أنواع البشرة" data-benefit="سطح مخملي ناعم مريح للنوم وسهلة النفخ والتخزين للتخييم">
+    <div class="image-container-today">
+        <img src="imgs/today/61-xXAhP20L._AC_SX679_.jpg" alt="Air Mattress">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 20%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">1,150<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">1,430.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">مرتبة هوائية قابلة للنفخ لشخص واحد، مثالية للتخييم أو الضيوف، سطح مخملي ناعم الملمس، زرقاء داكنة</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="computers started-today ending-today trending flash-deals last-chance coupons" data-brand="آردوينو" data-weight="45 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="لوحة تطوير برمجية ممتازة لبدء وتعلم مشاريع الإلكترونيات">
+    <div class="image-container-today">
+        <img src="imgs/today/71ago2dmR1L._AC_SL1500_.jpg" alt="Arduino">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 5%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">590<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">620.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">لوحة تطوير Arduino Uno R3 الأصلية مع كابل USB، مناسبة لمشاريع الإلكترونيات والبرمجة للمبتدئين</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="sports started-today ending-today trending flash-deals last-chance coupons" data-brand="سبورت كومفورت" data-weight="290 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تهوية تامة للقدم أثناء السير ونعل مرن مانع للانزلاق">
+    <div class="image-container-today">
+        <img src="imgs/today/71FA+zbp8zL._AC_SX500_.jpg" alt="Running Shoes">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 20%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">849<sup>50</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">1,050.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حذاء جري شبكي مريح للرجال، نعل مرن مضاد للانزلاق، مثالي للمشي والتمارين اليومية، متوفر بعدة ألوان</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="mobiles started-today ending-today trending flash-deals last-chance coupons" data-brand="ماج شيلد" data-weight="40 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="شحن MagSafe لاسلكي مغناطيسي سلس وحماية كاملة للكاميرا والظهر">
+    <div class="image-container-today">
+        <img src="imgs/today/71fI6N3F-ZL._AC_SY300_SX300_QL70_ML2_.jpg" alt="iPhone Case">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 15%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">350<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">410.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">جراب حماية مغناطيسي شفاف متوافق مع ماج سيف (MagSafe)، مقاوم للاصفرار والصدمات، لمسة ناعمة وحماية كاملة للكاميرا</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="kitchen started-today ending-today trending flash-deals last-chance coupons" data-brand="توب كيتشن" data-weight="1200 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="تنظيم وتجفيف الأطباق بكفاءة ومقاومة تامة للصدأ والترسبات">
+    <div class="image-container-today">
+        <img src="imgs/today/71gk1CdRafL._AC_SY300_SX300_QL70_ML2_.jpg" alt="Dish Rack">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 10%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">275<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">305.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">منظم ومجفف أطباق للمطبخ، مصنوع من البلاستيك المتين المقاوم للصدأ، تصميم وردي عصري يوفر مساحة كبيرة للأكواب والأطباق</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="automotive started-today ending-today trending flash-deals last-chance coupons" data-brand="أوسرام" data-weight="80 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="إضاءة هالوجين بيضاء قوية تزيد مدى الرؤية بنسبة 130%">
+    <div class="image-container-today">
+        <img src="imgs/today/71-hKH5mRVL._AC_SX679_.jpg" alt="Car Bulbs">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 12%</div>
+            <div class="text-badge-today">الأكثر مبيعاً</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">420<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">480.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">طقم لمبات هالوجين H7 للسيارات، إضاءة بيضاء قوية بمدى رؤية أبعد بنسبة 130%، سهلة التركيب وعمر افتراضي طويل</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="sports started-today ending-today trending flash-deals last-chance coupons" data-brand="أديداس" data-weight="330 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="بطانة داخلية مريحة جداً وتصميم كلاسيكي متين برباط">
+    <div class="image-container-today">
+        <img src="imgs/today/71J2VHZH5iL._AC_SY625_.jpg" alt="Adidas">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 25%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">2,100<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">2,800.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حذاء فلكس باونس من أديداس للرجال، تصميم كلاسيكي برباط، مناسب للارتداء اليومي ببطانة داخلية مريحة، لون كحلي</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="bags started-today ending-today trending flash-deals last-chance coupons" data-brand="أثليتيك" data-weight="450 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="مقاومة كاملة للقطع والماء مع جيوب مخصصة لعزل الأحذية والملابس">
+    <div class="image-container-today">
+        <img src="imgs/today/71Lx1aRd37L._AC_SX679_.jpg" alt="Gym Bag">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 30%</div>
+            <div class="text-badge-today">عرض محدود</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">550<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">785.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">شنطة واق من المطر للنادي والجيم، سعة كبيرة مع جيوب مخصصة للأحذية والملابس المبللة، خامة مقاومة للقطع والماء</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="kids started-today ending-today trending flash-deals last-chance coupons" data-brand="كيدز فاشن" data-weight="160 جرام" data-scent="بدون رائحة" data-age="أطفال" data-skin="بشرة حساسة لطيف عليها" data-benefit="نعل داخلي مبطن لدعم قدم الطفلة وحزام قابل للتعديل لسهولة اللبس">
+    <div class="image-container-today">
+        <img src="imgs/today/71qEWIT6u9L._AC_SX695_.jpg" alt="Kids Sandals">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 20%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">320<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">400.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">صندل بناتي بتصميم مريح مزين بزهور، نعل داخلي مبطن لدعم القدم، حزام قابل للتعديل لسهولة الارتداء والخلع</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="toys started-today ending-today trending flash-deals last-chance coupons" data-brand="هاسبرو" data-weight="750 جرام" data-scent="بدون رائحة" data-age="أطفال وبالغين" data-skin="لا ينطبق" data-benefit="تنمية مهارات التخطيط والذكاء المالي وقضاء وقت عائلي ممتع جداً">
+    <div class="image-container-today">
+        <img src="imgs/today/71QySZ02SDL._AC_SL1280_.jpg" alt="Monopoly">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 15%</div>
+            <div class="text-badge-today">ألعاب عائلية</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">650<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">765.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">لعبة مونوبولي الكلاسيكية لبيع وشراء العقارات، مناسبة للأعمار من 8 سنوات فما فوق، نسخة باللغة العربية والانجليزية</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="fashion started-today ending-today trending flash-deals last-chance coupons" data-brand="فوت وير" data-weight="280 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="جزء علوي شبكي للتهوية الممتازة ونعل خفيف مريح طوال اليوم">
+    <div class="image-container-today">
+        <img src="imgs/today/71rO+tSW0tL._AC_SY695_.jpg" alt="Shoes">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 20%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">980<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">1,225.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حذاء مشي رياضي للرجال برباط، جزء علوي شبكي يسمح بالتهوية، نعل خفيف الوزن لراحة تدوم طوال اليوم، لون أسود</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="health-care started-today ending-today trending flash-deals last-chance coupons" data-brand="كومفورت سليب" data-weight="35 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="جميع أنواع البشرة" data-benefit="حجب كامل تام للضوء وميموري فوم ناعم ومريح جداً للعين">
+    <div class="image-container-today">
+        <img src="imgs/today/71wF-xurT3L._AC_SY300_SX300_QL70_ML2_.jpg" alt="Sleep Mask">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 25%</div>
+            <div class="text-badge-today">الأكثر مبيعاً</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">145<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">195.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">قناع نوم ثلاثي الابعاد بتصميم مريح يحجب الضوء تماماً، مصنوع من الميموري فوم الناعم، قابل للتعديل لراحة العين</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="supermarket started-today ending-today trending flash-deals last-chance coupons" data-brand="بُن البرازيل" data-weight="250 جرام" data-scent="رائحة قهوة أرابيكا غنية" data-age="بالغين" data-skin="لا ينطبق" data-benefit="نكهة غنية وقوام متوازن ممتاز لإسبريسو والفلتر">
+    <div class="image-container-today">
+        <img src="imgs/today/81k2xor4bdL._AC_SX679_.jpg" alt="Coffee">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 12%</div>
+            <div class="text-badge-today">منتج مميز</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">285<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">325.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حبوب قهوة أرابيكا 100% محمصة بعناية، نكهة غنية وقوام متوازن، مناسبة لجميع طرق التحضير (إسبريسو، فلتر)، 250 جرام</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="outdoor started-today ending-today trending flash-deals last-chance coupons" data-brand="كامب جير" data-weight="320 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="تحمل شديد للظروف الجوية الصعبة والأوزان العالية في التخييم">
+    <div class="image-container-today">
+        <img src="imgs/today/81RsmF4FrML._AC_SL1500_.jpg" alt="Paracord">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 5%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">115<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">121.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حبل باراكورد 550 متعدد الاستخدامات بطول 30 متر، شديد التحمل ومقاوم للظروف الجوية، مثالي للتخييم والأنشطة الخارجية</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="bags started-today ending-today trending flash-deals last-chance coupons" data-brand="أديداس" data-weight="550 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="مساحة آمنة ومخصصة للابتوب وجيوب جانبية متينة للزمزمية">
+    <div class="image-container-today">
+        <img src="imgs/today/91zwykRx7+L._AC_SX679_.jpg" alt="Backpack">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 25%</div>
+            <div class="text-badge-today">أفضل اختيار</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">1,250<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">1,665.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">حقيبة ظهر أديداس باور 6 للجنسين، متينة ومثالية للتمارين أو الاستخدام اليومي، مزودة بجيوب جانبية للزمزمية ومساحة للابتوب</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="kitchen started-today ending-today trending flash-deals last-chance coupons" data-brand="جرانيت ستون" data-weight="650 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="سطح غير لاصق تماماً وسهل التنظيف مع يد خشبية عازلة">
+    <div class="image-container-today">
+        <img src="imgs/today/414O9mDrS1L._AC_SY300_SX300_QL70_ML2_.jpg" alt="Saucepan">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 15%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">320<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">375.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">كسرولة مطبخ جرانيت مقاس 16 سم بيد خشبية عازلة للحرارة، سطح غير لاصق وسهل التنظيف، لون وردي باستيل جذاب</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="office started-today ending-today trending flash-deals last-chance coupons" data-brand="برينت برو" data-weight="400 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="لاصق قوي جداً ومقاومة تامة للماء والزيوت لضمان سلامة الشحنات">
+    <div class="image-container-today">
+        <img src="imgs/today/512yJXI-aDL._AC_SL1000_.jpg" alt="Labels">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 10%</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">85<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">95.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">بكر ملصقات شحن حراري مقاس 4×6 بوصة، لاصق قوي جداً ومقاوم للماء والزيوت، متوافق مع معظم الطابعات الحرارية</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="bags started-today ending-today trending flash-deals last-chance coupons" data-brand="جلد طبيعي" data-weight="140 جرام" data-scent="بدون رائحة" data-age="بالغين" data-skin="لا ينطبق" data-benefit="تنظيم ممتاز بجيوب متعددة وتصميم كلاسيكي متين ثنائي الطي">
+    <div class="image-container-today">
+        <img src="imgs/today/813+CQAJuQL._AC_SX679_.jpg" alt="Wallet">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 20%</div>
+            <div class="text-badge-today">عرض خاص</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">450<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">560.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">محفظة رجالية من الجلد الطبيعي بتصميم ثنائي الطي، قسمين للنقود وجيوب متعددة للكروت، لون أزرق وهافان عصري</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+
+<div class="product-card-today" data-category="electronics started-today ending-today trending flash-deals last-chance coupons" data-brand="سامسونج" data-weight="25000 جرام" data-scent="بدون رائحة" data-age="جميع الأعمار" data-skin="لا ينطبق" data-benefit="معالجة ذكية بدقة 4K مع ميزة تتبع الصوت المذهلة">
+    <div class="image-container-today">
+        <img src="imgs/today/916CAVCYdxL._AC_SX522_.jpg" alt="TV">
+        <button class="add-to-cart-btn add-btn-today">+</button>
+    </div>
+    <div class="text-container-today">
+        <div class="badge-row-today">
+            <div class="discount-badge-today">خصم 25%</div>
+            <div class="text-badge-today">عرض لمدة محدودة</div>
+        </div>
+        <div class="price-row-today">
+            <h3 class="prod-price">33,499<sup>00</sup><sup>جنيه</sup></h3>
+            <p>سعر القائمة:<span class="list-price-today">44,499.00 جنيه</span></p>
+        </div>
+        <p class="prod-title">سامسونج تلفزيون سمارت نيو QLED بدقة 4K مقاس 65 بوصة، معالج كوانتوم فور كيه، ميزة تتبع الصوت وتصميم نحيف جداً</p>
+        <a href="#" class="product-link-today">عروض من هذه العلامة التجارية</a>
+    </div>
+</div>
+    </div>
+  </main>
+
+
+       <div class="res-card">
+          <a href="">عرض كل النتائج</a>
+       </div>
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+  <footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+  </footer>
+
+</div>
+
+  <script src="main.js"></script>
+</body>
+</html>

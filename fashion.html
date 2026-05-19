@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" type="image/x-icon" href="imgs/loogo.webp">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home">
+
+  <!-- Header -->
+  <header class="header">
+    <!-- Top Header -->
+    <div class="top-header">
+      <!-- Left Side -->
+      <div class="nav-left">
+        <a href="index.html">
+          <div class="logo">
+          <img src="imgs/logo.png">
+        </div>
+        </a>
+        <div class="location">
+          <i class="fa-solid fa-location-dot"></i>
+          <div class="loc-text">
+            <p>جار التوصيل الى New Cairo...</p>
+            <h3>تحديث الموقع </h3>
+          </div>
+        </div>
+      </div>
+      <!-- Search -->
+      <div class="nav-fill">
+        <div class="nav-search">
+         <div class="nav-search-facets">
+            <select id="search-dropdown">
+              <option>جميع الاقسام</option>
+              <option>الالات الموسيقية</option>
+              <option>أجهزة Amazon</option>
+              <option>أدوات وتحسينات المنزل</option>
+              <option>أزياء Amazon</option>
+              <option>ألعاب الفيديو</option>
+              <option>أمازون بازار</option>
+              <option>اشترك ووفّر</option>
+              <option>الألعاب والدمى</option>
+              <option>الإلكترونيات</option>
+              <option>البقالة والطعام الفاخر</option>
+              <option>الجمال والعناية الشخصية</option>
+              <option>الرياضة واللياقة البدنية</option>
+              <option>الصناعة والعلم</option>
+              <option>الفنون والحرف والخياطة</option>
+              <option>المنزل والحديقة</option>
+              <option>برمجية</option>
+              <option>بطاقات الهدايا</option>
+              <option>طفل</option>
+              <option>عروض مستودع أمازون</option>
+              <option>قطع وإكسسوارات السيارات</option>
+              <option>كتب</option>
+              <option>مستلزمات الحيوانات الأليفة</option>
+              <option>مستلزمات الرعاية الصحية والأسرة والطفل</option>
+              <option>منتجات المكتب</option>
+              <option>منتجات المنزل</option>
+            </select> <span id="display-span">الكل </span>
+            <i class="fa-solid fa-caret-down custom-arrow"></i>
+         </div>
+         <input type="text" placeholder="ابحث في Amazon.eg">
+         <button class="nav-search-submit">
+          <i class="fa-solid fa-magnifying-glass"></i>
+         </button>
+       </div>
+      </div>
+      <!-- Right Side -->
+      <div class="nav-right">
+          <!-- Language -->
+      <div class="dropdown">
+        <div class="dropbtn">
+          <div class="par1-dropbtn">
+            <img src="imgs/egypt-flag.png" alt="Egypt" width="18">
+            <span><b>AR</b></span>
+          </div>
+          <i class="fa-solid fa-caret-down lang-right "></i>
+        </div>
+        <div class="dropdown-content">
+          <div class="arrow-up"></div>
+            <p class="title">تغيير اللغة</p>
+            <div class="container">
+              <label >
+              <input type="radio" checked="checked" name="radio"> العربية - AR
+            </label>
+            </div>
+            <hr>
+            <div class="container">
+              <label >
+                <input type="radio" name="radio"> English - EN
+              </label>
+            </div>
+           <hr>
+           <div class="region">
+            <img src="imgs/egypt-flag.png" width="15">
+            <span>أنت تتسوق على Amazon.eg</span>
+           </div>
+           <a href="#" class="change-country">تغيير البلد/المنطقة</a>
+        </div>
+      </div>
+      <!-- Account -->
+      <a class="account-a" href="signin.html">
+            <div class="account">
+        <div class="account-dropdown">
+            <div class="account-show">
+              <p>مرحبًا، تسجيل الدخول</p>
+              <h3>الحساب والقوائم</h3>
+            </div>
+            <i class="fa-solid fa-caret-down account-right "></i>
+        </div>
+        <div class="account-content">
+          <div class="arrow-up-account"></div>
+            <div class="cont1-accout">
+              <button>تسجيل الدخول</button>
+              <p>هل أنت مستخدم جديد؟ <a href="#">ابدأ من هنا.</a></p>
+            </div>
+            <div class="cont2-accout">
+              <div class="account-cont1">
+                <h3>قوائمك</h3>
+                <a href="">انشاء قائمة</a>
+              </div>
+              <div class="account-cont2">
+                <h3>حسابك</h3>
+                <a href="">حسابك</a>
+                <a href="">مشترياتك</a>
+                <a href="">عناوينك</a>
+                <a href="">قوائمك</a>
+                <a href="">توصياتك</a>
+                <a href="">السلع الخاصة بخاصية اشترك ووفّر</a>
+                <a href="">عضوية برايم الخاصة بك</a>
+                <a href="">حساب البيع الخاص بك</a>
+              </div>
+            </div>
+        </div>
+            </div>
+      </a>
+      <!-- purchases -->
+      <a href="cart.html" class="purchases-a">
+            <div class="purchases">
+               <h3>مشترياتك</h3>
+            </div>
+      </a>
+      <!-- Cart -->
+      <a href="cart.html" class="cart-a">
+            <div class="cart" >
+          <div class="cart-icon" id="cartIcon">
+              <i class="fa-solid fa-cart-shopping"></i>
+              <span class="cart-count">0</span>
+          </div>
+          <div class="cart-text" id="cartText">
+              <h3>عربة التسوق</h3>
+          </div>
+            </div>
+      </a>
+      </div>
+    </div>
+    <!-- Bottom Header -->
+    <div class="bottom-header">
+      <!-- Right Side -->
+      <div class="navbar">
+        <a href="javascript:void(0)" class="menu-dropdown" onclick="openSidebar()">
+          <i class="fa-solid fa-bars"></i>
+          <span>الكل</span>
+        </a>
+        <a href="bazaar.html">بازار</a>
+        <a href="today's-offers.html">عروض اليوم</a>
+        <a href="mobiles.html">موبايلات</a>
+        <a href="electronics.html">الالكترونيات</a>
+        <a href="prime.html">برايم<i class="fa-solid fa-caret-down"></i></a>
+        <a href="home-cosmetics.html">مستحضرات المنزل</a>
+        <a href="fashion.html">الموضة</a>
+        <a href="supermarket.html">السوبر ماركت</a>
+        <a href="toys.html">الدمى والألعاب</a>
+        <a href="home-appliances.html">الأجهزة المنزلية</a>
+        <a href="gift-cards.html">بطاقات الهدايا</a>
+        <a href="video-games.html">ألعاب الفيديو</a>
+      </div>
+      <div class="e3lan">
+        <img src="imgs/e3lan.jpg" alt="">
+      </div>
+    </div>
+  </header>
+
+
+
+
+  <main class="mobiles">
+     <div class="cloud"></div>
+    <aside>
+      <div class="aside-part3">
+        <h3>القسم</h3>
+      </div>
+      <div class="aside-part2">
+        <h3>أزياء</h3>
+        <ul class="p1">
+            <li><a href="">نساء</a></li>
+            <li><a href="">رجال</a></li>
+            <li><a href="">بنات</a></li>
+            <li><a href="">أولاد</a></li>
+            <li><a href="">الطفل</a></li>
+            <li><a href="">الأمتعة ومعدات السفر</a></li>
+            <li><a href="">المبتكرات والاستخدامات الخاصة</a></li>
+            <li><a href="">اكسسوارات الأحذية والمجوهرات والساعات</a></li>
+            <li><a href="">ملابس تقليدية وثقافية</a></li>
+            <li><a href="">الأزياء الموحدة والعمل والسلامة</a></li>
+            <li><a href="">ملابس رياضية متخصصة</a></li>
+        </ul>
+      </div>
+      <div class="aside-part3">
+        <h3>مؤهل للحصول على شحن مجاني</h3>
+        <a href=""><SPan><div class="square"></div>الشحن المجاني</SPan><br> يحصل جميع المستخدمين على شحن مجاني للطلبات التي تشحن من قبل أمازون</a>
+      </div>
+      <div class="aside-part3">
+        <h3>يوم التوصيل</h3>
+        <a href=""><SPan><div class="square"></div>احصل عليها اليوم</SPan></a>
+        <a href=""><SPan><div class="square"></div>احصل عليها غداً</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>العلامة التجارية</h3>
+        <a href=""><span><div class="square"></div>اديداس</span></a><br>
+        <a href=""><span><div class="square"></div>دايس</span></a><br>
+        <a href=""><span><div class="square"></div>قطونيل</span></a><br>
+        <a href=""><span><div class="square"></div>بوما</span></a><br>
+        <a href=""><span><div class="square"></div>LC واكيكي</span></a><br>
+        <a href=""><span><div class="square"></div>Andora</span></a><br>
+        <a href=""><span><div class="square"></div>Charmaine</span></a><br>
+        <a href=""><span><div class="square"></div>Mintra</span></a><br>
+        <a href=""><span><div class="square"></div>اوندا</span></a><br>
+        <a href=""><span><div class="square"></div>كارينا</span></a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>الحالة</h3>
+        <a href=""><SPan><div class="square"></div>جديد</SPan></a><br>
+        <a href=""><SPan><div class="square"></div>مستخدم</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>آراء العميل</h3>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-solid fa-star"></i>
+        <i class="fa-regular fa-star"></i>
+        <a href="">وأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>السعر</h3>
+        <a href="">حتى 25 جنيه</a><br>
+        <a href="">25 إلى 50 جنيه</a><br>
+        <a href="">50 إلى 100 جنيه</a><br>
+        <a href="">100 إلى 200 جنيه</a><br>
+        <a href="">200 إلى 300 جنيه</a><br>
+        <a href="">300 إلى 400 جنيه</a><br>
+        <a href="">400 جنيه فأكثر</a>
+      </div>
+      <div class="aside-part3">
+        <h3>العروض والتخفيضات</h3>
+        <a href="">جميع الخصومات</a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>تشحن من قبل أمازون</h3>
+        <a href=""><SPan><div class="square"></div> يشحن من قبل أمازون</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>وصل حديثا</h3>
+        <a href="">آخر 7 أيام</a><br>
+        <a href="">آخر 30 يومًا</a><br>
+        <a href="">آخر 90 يومًا</a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>البائع</h3>
+        <a href=""><span><div class="square"></div>Amazon.eg</span></a><br>
+        <a href=""><span><div class="square"></div>LC WAIKIKI EG</span></a><br>
+        <a href=""><span><div class="square"></div>المصرية للاكسسوارات</span></a><br>
+        <a href=""><span><div class="square"></div>sea scene store</span></a><br>
+        <a href=""><span><div class="square"></div>meza_egy</span></a><br>
+        <a href=""><span><div class="square"></div>Cotton-Home</span></a><br>
+        <a href=""><span><div class="square"></div>Amazon Resale</span></a><br>
+      </div>
+      <div class="aside-part3">
+        <h3>التوفر</h3>
+        <a href=""><SPan><div class="square"></div>في المخزون فقط</SPan></a>
+      </div>
+      <div class="aside-part3">
+        <h3>الجنس</h3>
+        <a href=""><span><div class="square"></div>الرجال</span></a><br>
+        <a href=""><span><div class="square"></div>النساء</span></a><br>
+        <a href=""><span><div class="square"></div>الأولاد</span></a><br>
+        <a href=""><span><div class="square"></div>الفتيات</span></a><br>
+        <a href=""><span><div class="square"></div>رُضع</span></a><br>
+        <a href=""><span><div class="square"></div>للجنسين</span></a><br>
+      </div>
+    </aside>
+
+    <div class="main-mobile">
+      <div class="main-mobile1">
+        <h2>موضة</h2>
+
+        <div class="slider slider-home">
+          <div class="slides">
+            <img src="imgs/fushion/a1.jpg" class="slide active">
+            <img src="imgs/fushion/a2.jpg" class="slide">
+          </div>
+          <div class="btns btns-home">
+            <button class="prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="next"></i><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+       </div>
+      
+      </div>
+      <div class="fushion-imgs">
+        <h3>تصفية الموضة | تبدأ من 199 جنيه</h3>
+        <div class="img-fushion">
+          <img src="imgs/fushion/a3.jpg" alt="">
+          <img src="imgs/fushion/a4.jpg" alt="">
+        </div>
+      </div>
+      <div class="mobile-slider ">
+      <div class="mobile-slider-container container-fashion">
+        <h2 class="mobile-title">موضة الرجال</h2>
+        <button class="prev-btn-fash"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="next-btn-fash"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mobile-wrapper elec-wrapper">
+          <div class="mobile-card img-fu"><img src="imgs/fushion/b1.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/b2.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/b3.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/b4.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/b5.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/b6.jpg"  alt=""></div>          
+        </div>
+      </div>
+      </div>
+      <div class="mobile-slider ">
+      <div class="mobile-slider-container container-fashion">
+        <h2 class="mobile-title">موضة النساء</h2>
+        <button class="prev-btn-fash"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="next-btn-fash"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mobile-wrapper elec-wrapper">
+          <div class="mobile-card img-fu"><img src="imgs/fushion/c1.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/c2.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/c3.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/c4.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/c5.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/c6.jpg"  alt=""></div>          
+        </div>
+      </div>
+      </div>
+      <div class="fushion-imgs">
+        <h3>باكدج الأساسيات | تبدأ من 99 جنيه</h3>
+        <div class="img-fushion">
+          <img src="imgs/fushion/d1.jpg" alt="">
+          <img src="imgs/fushion/d2.jpg" alt="">
+        </div>
+      </div>
+      <div class="mobile-slider ">
+      <div class="mobile-slider-container container-fashion">
+        <h2 class="mobile-title">أجدد البراندات المحلية | أحذية و حقائب</h2>
+        <button class="prev-btn-fash"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="next-btn-fash"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mobile-wrapper elec-wrapper">
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e1.png"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e2.png"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e3.png"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e4.png"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e5.png"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e6.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e7.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e8.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e9.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e10.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e11.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e12.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e13.png"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e14.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e15.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e16.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e17.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e18.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e19.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e20.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/e21.jpg"  alt=""></div>         
+        </div>
+      </div>
+      </div>
+      <div class="mobile-slider ">
+      <div class="mobile-slider-container container-fashion">
+        <h2 class="mobile-title">أجدد البراندات المحلية | ملابس</h2>
+        <button class="prev-btn-fash"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="next-btn-fash"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="mobile-wrapper elec-wrapper">
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f1.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f2.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f3.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f4.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f5.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f6.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f7.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f8.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f9.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f10.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f11.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f12.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f13.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f14.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f15.jpg"  alt=""></div>
+          <div class="mobile-card img-fu"><img src="imgs/fushion/f16.jpg"  alt=""></div>         
+        </div>
+      </div>
+      </div>
+      <div class="img-fushion">
+          <img src="imgs/fushion/a3.jpg" alt="">
+          <img src="imgs/fushion/a4.jpg" alt="">
+      </div>
+      <div class="img-fush">
+          <img src="imgs/fushion/h1.jpg" alt="">
+          <img src="imgs/fushion/h2.jpg" alt="">
+          <img src="imgs/fushion/h3.jpg" alt="">
+      </div>
+      <hr>
+      <div class="image-fush">
+          <div class="img-fu"><img src="imgs/fushion/i1.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i2.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i3.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i4.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i5.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i6.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i7.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i8.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i9.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i10.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i11.jpg"  alt=""></div>
+          <div class="img-fu"><img src="imgs/fushion/i12.jpg"  alt=""></div>
+      </div>      
+      <hr>
+      <div class="marka">
+            <h2>تسوق حسب الماركة</h2>
+            <div class="markaa-img">
+            <img src="imgs/fushion/z1.jpg" alt="">
+            <img src="imgs/fushion/z2.jpg" alt="">
+            <img src="imgs/fushion/z3.jpg" alt="">
+            <img src="imgs/fushion/z4.jpg" alt="">
+            <img src="imgs/fushion/z5.jpg" alt="">
+            <img src="imgs/fushion/z6.jpg" alt="">
+            <img src="imgs/fushion/z7.jpg" alt="">
+            <img src="imgs/fushion/z8.jpg" alt="">
+            <img src="imgs/fushion/z9.jpg" alt="">
+            <img src="imgs/fushion/z10.jpg" alt="">
+            <img src="imgs/fushion/z11.jpg" alt="">
+            <img src="imgs/fushion/z12.jpg" alt="">
+            <img src="imgs/fushion/z13.jpg" alt="">
+            <img src="imgs/fushion/z14.jpg" alt="">
+            <img src="imgs/fushion/z15.jpg" alt="">
+            <img src="imgs/fushion/z16.jpg" alt="">
+            <img src="imgs/fushion/z17.jpg" alt="">
+            <img src="imgs/fushion/z18.jpg" alt="">
+            <img src="imgs/fushion/z19.jpg" alt="">
+            <img src="imgs/fushion/z20.jpg" alt="">
+            <img src="imgs/fushion/z21.jpg" alt="">
+            <img src="imgs/fushion/z22.jpg" alt="">
+            <img src="imgs/fushion/z23.png" alt="">
+            <img src="imgs/fushion/z24.jpg" alt="">
+            <img src="imgs/fushion/z25.jpg" alt="">
+            <img src="imgs/fushion/z26.jpg" alt="">
+            <img src="imgs/fushion/z27.jpg" alt="">
+            <img src="imgs/fushion/z28.jpg" alt="">
+            <img src="imgs/fushion/z29.jpg" alt="">
+            <img src="imgs/fushion/z30.jpg" alt="">
+            <img src="imgs/fushion/z31.jpg" alt="">
+            <img src="imgs/fushion/z32.jpg" alt="">
+            <img src="imgs/fushion/z33.jpg" alt="">
+            <img src="imgs/fushion/z34.jpg" alt="">
+            <img src="imgs/fushion/z35.jpg" alt="">
+            <img src="imgs/fushion/z36.png" alt="">
+            <img src="imgs/fushion/z37.jpg" alt="">
+            <img src="imgs/fushion/z38.jpg" alt="">
+            <img src="imgs/fushion/z39.jpg" alt="">
+            <img src="imgs/fushion/z40.jpg" alt="">
+            <img src="imgs/fushion/z41.png" alt="">
+            <img src="imgs/fushion/z42.jpg" alt="">
+            <img src="imgs/fushion/z43.png" alt="">
+            <img src="imgs/fushion/z44.jpg" alt="">
+            <img src="imgs/fushion/z45.png" alt="">
+            <img src="imgs/fushion/z46.jpg" alt="">
+            <img src="imgs/fushion/z47.png" alt="">
+            <img src="imgs/fushion/z48.jpg" alt="">
+            <img src="imgs/fushion/z49.jpg" alt="">
+            <img src="imgs/fushion/z50.png" alt="">
+            <img src="imgs/fushion/z51.jpg" alt="">
+            <img src="imgs/fushion/z52.jpg" alt="">
+            <img src="imgs/fushion/z53.jpg" alt="">
+            <img src="imgs/fushion/z54.png" alt="">
+          </div>
+      </div>
+      <div class="title-mob">
+            <a href=""><p> 12-12 من 313 نتائج ل<span> أزياء</span></p></a>
+      </div>
+      <div class="card-mob card-fash">
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j1.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>بامبرز</h3>
+    <h3 class="p-name">حفاضات أطفال من بامبرز، 60 قطعة، مقاس 1 (2-5 كجم)، بخلاصة الصبار</h3>
+    <div class="rating">
+      <span>4.8</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 2 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>329 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j2.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>اي لوك</h3>
+    <h3 class="p-name">محول قابس السفر من اي لوك</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>80</sup>53 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j3.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">بخاخة عطر للسفر سهلة التعبئة على شكل حرف V، مصنوعة من الزجاج والمعدن، ألوان متنوعة</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>20 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j4.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>VETELLY</h3>
+    <h3 class="p-name">بونيه نوم ساتان من قماش ناعم فاخر، مقاس لارج، لون عشوائي من فيتيلي</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>51 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j5.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>دايس</h3>
+    <h3 class="p-name">بوكسر رجالي متعدد الألوان - 5 قطع، من دايس</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>340 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j6.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>وايت</h3>
+    <h3 class="p-name">مناديل مبللة للأحذية من وايت (عبوة من 20 قطعة)- حجم قياسي</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>39 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j7.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">شنطة كروس بودي رجالي , شنكة كروس بودي مصنوغه من القماش , تصميم عصري تحتوي علي</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>70</sup>150 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j8.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>JICOOT</h3>
+    <h3 class="p-name">فرش متعددة الوظائف مزودة بموزع للصابون بشعيرات ناعمة لتنظيف الأحذية وغسيل الملابس</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>19 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j9.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>دايس</h3>
+    <h3 class="p-name">طقم شرابات ليكرا للرجال سادة من دايس، 3 أزواج</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>89 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j10.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>JICOOT</h3>
+    <h3 class="p-name">فرش متعددة الوظائف مزودة بموزع للصابون بشعيرات ناعمة لتنظيف الأحذية وغسيل الملابس</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>19 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/fushion/j1.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3>بامبرز</h3>
+    <h3 class="p-name">حفاضات أطفال من بامبرز، 60 قطعة، مقاس 1 (2-5 كجم)، بخلاصة الصبار</h3>
+    <div class="rating">
+      <span>4.8</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 2 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>329 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع <span>غداً، 1 مايو</span></p>
+  </div>
+          </div>
+          <div class="card elec-card-last">
+  <div class="img-card">
+    <img src="imgs/electronics/j8.jpg" alt="Anker 30W Charger">
+  </div>
+  <div class="info-card">
+    <h3 class="p-name">كابل USB-C الى USB A 3.0 من انكر (6 قدم/1.8 متر)، كيبل شحن مضفر من النوع سي عالي المتانة متوافق مع جميع اجهزة اندرويد والمزيد</h3>
+    <div class="rating">
+      <span>4.7</span>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i>
+      <i class="fa-solid fa-star"></i> <span class="count">(1,120)</span>
+    </div>
+    <p class="offer">تم شراء 1 ألف+ سلعة في الشهر الماضي</p>
+    <p class="price"><sup>00</sup>160 <sup>جنيه</sup></p>
+    <p class="offer">10% off NBE Visa Signature Credit Cards</p>
+    <p class="date">توصيل مجاني <span>الاحد، 3 مايو</span></p>
+    <p class="date">أو توصيل أسرع<span>غداً، 1 مايو</span></p>
+    <p class="offer">خيارات أخرى للشراء</p>
+    <p>140.00 جنيه<span class="use">(6 العروض المستعملة و الجديدة)</span></p>
+  </div>
+          </div>
+        </div>
+      <div class="res-card">
+          <a href="">عرض كل النتائج</a>
+      </div>
+
+    </div>
+
+
+     
+    
+
+  </main>
+  
+
+
+<div id="sidebar-overlay" class="sidebar-overlay" onclick="closeSidebar()"></div>
+
+<!-- القائمة الجانبية -->
+<div id="side-menu" class="sidebarall">
+    <!-- رأس القائمة -->
+    <div class="sidebar-headerall">
+        <i class="fa-solid fa-circle-user"></i>
+        <span>مرحبًا، تسجيل الدخول</span>
+        <!-- زر الإغلاق X -->
+        <button class="close-btn" onclick="closeSidebar()">&times;</button>
+    </div>
+
+    <!-- محتوى القائمة -->
+    <div class="sidebar-contentall">
+        <h3>الأكثر شيوعاً</h3>
+        <ul>
+            <li><a href="#">الأكثر مبيعاً</a></li>
+            <li><a href="#">الإصدارات الحديثة</a></li>
+            <li><a href="#">الأكثر تحركاً</a></li>
+        </ul>
+        <hr>
+        <h3>الأجهزة والمحتوى الرقمي</h3>
+        <ul>
+            <li><a href="#">قارئات Kindle الإلكترونية والكتب<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>تسوق حسب القسم</h3>
+        <ul>
+            <li><a href="#">الهواتف المحمولة والأجهزة اللوحية والإكسسوارات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة الكمبيوتر والمستلزمات المكتبية<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">أجهزة التلفزيون والإلكترونيات<i class="fa-solid fa-chevron-left"></i></a></li>
+            <li><a href="#">الأزياء النسائية<i class="fa-solid fa-chevron-left"></i></a></li>
+        </ul>
+        <hr>
+        <h3>البرامج والميزات</h3>
+        <ul>
+            <li><a href="#">بازار</a></li>
+            <li><a href="#">منفذ أمازون</a></li>
+            <li><a href="#">البيع على أمازون</a></li>
+            <li><a href="#">اشترك ووفّر</a></li>
+        </ul>
+        <hr>
+        <h3>المساعدة والإعدادات</h3>
+        <ul>
+            <li><a href="#">حسابك</a></li>
+            <li><a href="#">المساعدة</a></li>
+            <li><a href="#">تسجيل الدخول</a></li>
+        </ul>
+    </div>
+</div>
+
+
+
+
+
+
+
+<footer>
+  <button class="back-to-top" onclick="document.querySelector('.home').scrollIntoView({ behavior: 'smooth' });">الرجوع للأعلى</button>
+  <div class="footer-links">
+    <div class="link-column">
+      <h3>اعرف المزيد عنا</h3>
+      <a href="#">معلومات عن أمازون</a>
+      <a href="#">وظائف</a>
+      <a href="#">أمازون ساينس</a>
+    </div>
+    <div class="link-column">
+      <h3>تسوق معنا</h3>
+      <a href="#">حسابك</a>
+      <a href="#">مشترياتك</a>
+      <a href="#">عناوينك</a>
+      <a href="#">قوائمك</a>
+    </div>
+    <div class="link-column">
+      <h3>كن شريكاً معنا</h3>
+      <a href="#">حماية وبناء علامتك التجارية</a>
+      <a href="#">أعلن عن منتجاتك</a>
+      <a href="#">البيع على أمازون</a>
+      <a href="#">الشحن مع أمازون</a>
+    </div>
+    <div class="link-column">
+      <h3>دعنا نساعدك</h3>
+      <a href="#">المساعدة</a>
+      <a href="#">سياسات وأسعار الشحن</a>
+      <a href="#">طلبات الإرجاع والاستبدال</a>
+      <a href="#">تحميل تطبيق أمازون</a>
+    </div>
+  </div>
+  <div class="footer-settings">
+    <img src="imgs/logo.png" alt="Amazon Logo" class="footer-logo">
+    <div class="settings-buttons">
+      <div class="setting-item bar1">
+           <i class="fa-solid fa-globe"></i>
+           <p>اللغة العربية</p>
+           <img src="imgs/caret-double-vertical-svgrepo-com.svg">
+      </div>
+      <div class="setting-item bar2">
+        <img src="imgs/egypt-flag.png" >
+        <p>مصر</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-services">
+      <div class="service-item"><span>أمازون Advertising</span>إيجاد العملاء وجذبهم والتفاعل معهم</div>
+      <div class="service-item"><span>البيع على أمازو</span>ابدأ البيع عبر الإنترنت اليوم!</div>
+      <div class="service-item"><span>أمازون ويب سيرفيسز</span>خدمات الحوسبة السحابية</div>
+      <div class="service-item"><span>جودريدز</span>المراجعات والتوصيات الخاصة بالكتب</div>
+      <!-- <div class="footer-servicess"> -->
+      <div class="service-itemm"><span>Audible</span>استمع إلى الكتب والعروض الصوتية الأصلية</div>
+      <div class="service-itemm"><span>IMDb</span>أفلام، وبرامج تلفزيونية ومشاهير</div>
+      <div class="service-itemm"><span>Alexa</span>تحليلات قابلة للتنفيذ للويب</div>
+      <div class="service-itemm"><span>Shopbop</span>مصمِّم
+علامات تجارية للأزياء</div>
+  <!-- </div> -->
+  </div>
+
+  <div class="footer-copy">
+    <div class="policy-links">
+      <a href="#">شروط الاستخدام والبيع</a>
+      <a href="#">إشعار الخصوصية</a>
+      <a href="#">إعلانات بحسب الاهتمامات</a>
+    </div>
+    <p>حقوق الطبع والنشر © لعام 1996-2026 محفوظة لشركة Amazon.com أو الشركات التابعة لها</p>
+  </div>
+</footer>
+
+</div>
+  <script src="main.js"></script>
+</body>
+</html>
